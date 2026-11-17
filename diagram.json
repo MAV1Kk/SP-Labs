@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "author": "Максим Гарбузюк",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-st-nucleo-c031c6",
+      "id": "nucleo",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "board-bmp180",
+      "id": "bmp",
+      "top": -90,
+      "left": 280,
+      "attrs": {
+        "pressure": "104000",
+        "temperature": "23"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "dial",
+      "top": 35,
+      "left": 285,
+      "attrs": {
+        "value": "512"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "trial",
+      "top": 133,
+      "left": 300,
+      "attrs": {
+        "color": "blue",
+        "label": "TEST"
+      }
+    },
+    {
+      "type": "wokwi-logic-analyzer",
+      "id": "logic",
+      "top": 223,
+      "left": 270,
+      "attrs": {
+        "channelNames": "SCL,SDA,PA5,USART2_TX,KEY,D5,D6,D7"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "$serialMonitor:TX",
+      "nucleo:PA3",
+      "",
+      []
+    ],
+    [
+      "$serialMonitor:RX",
+      "nucleo:PA2",
+      "",
+      []
+    ],
+    [
+      "nucleo:3.3V",
+      "bmp:VCC",
+      "red",
+      []
+    ],
+    [
+      "nucleo:GND.1",
+      "bmp:GND",
+      "black",
+      []
+    ],
+    [
+      "nucleo:PB8",
+      "bmp:SCL",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PB9",
+      "bmp:SDA",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:3.3V",
+      "dial:VCC",
+      "red",
+      []
+    ],
+    [
+      "nucleo:GND.1",
+      "dial:GND",
+      "black",
+      []
+    ],
+    [
+      "nucleo:PA0",
+      "dial:SIG",
+      "orange",
+      []
+    ],
+    [
+      "nucleo:PC13",
+      "trial:1.l",
+      "purple",
+      []
+    ],
+    [
+      "nucleo:GND.1",
+      "trial:2.l",
+      "black",
+      []
+    ],
+    [
+      "nucleo:GND.1",
+      "logic:GND",
+      "black",
+      []
+    ],
+    [
+      "nucleo:PB8",
+      "logic:D0",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PB9",
+      "logic:D1",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PA5",
+      "logic:D2",
+      "limegreen",
+      []
+    ],
+    [
+      "nucleo:PA2",
+      "logic:D3",
+      "gray",
+      []
+    ],
+    [
+      "nucleo:PC13",
+      "logic:D4",
+      "purple",
+      []
+    ]
+  ],
+  "dependencies": {}
+}
