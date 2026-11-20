@@ -1,0 +1,15 @@
+BOOT SealSlope Lab01 SYSCLK=48000000 Hz
+INIT GPIO=OK USART2=OK I2C1=OK ADC1=OK
+I2C bus check addr=0x77 hal=0
+tick 1 t_ms=1000 led=1
+tick 2 t_ms=2000 led=0
+tick 3 t_ms=3000 led=1
+tick 4 t_ms=4000 led=0
+tick 5 t_ms=5000 led=1
+tick 6 t_ms=6000 led=0
+tick 7 t_ms=7000 led=1
+tick 8 t_ms=8000 led=0
+tick 9 t_ms=9000 led=1
+tick 10 t_ms=10000 led=0
+tick 11 t_ms=11000 led=1
+tick 12 t_ms=12000 led=0
