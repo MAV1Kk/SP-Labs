@@ -2,3 +2,5 @@
 firmware/build/
 wokwi.vcd
 *.swp
+
+build-host/

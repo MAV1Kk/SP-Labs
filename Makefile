@@ -12,3 +12,30 @@ build: image
 
 clean:
 	$(MAKE) -C firmware clean
+
+HOST_CC ?= cc
+HOSTFLAGS ?= -O1 -g -std=c11 -Wall -Wextra -Werror
+HOST_INCLUDES = -Ifirmware/App -Ifirmware/Devices
+HOST_SOURCES = tests/sensors_test.c firmware/App/inputs.c firmware/App/pressure_cycle.c firmware/Devices/bmp180.c
+HOST_HEADERS = $(wildcard firmware/App/*.h firmware/Devices/*.h)
+TEST_DIR = build-host
+
+.PHONY: test sanitize check-layers
+
+test: check-layers $(TEST_DIR)/sensors_test
+	$(TEST_DIR)/sensors_test
+
+sanitize: check-layers $(TEST_DIR)/sensors_test_sanitized
+	$(TEST_DIR)/sensors_test_sanitized
+
+check-layers:
+	@if grep -En '^[[:space:]]*#[[:space:]]*include.*(stm32|\<main\.h\>)' firmware/App/*.[ch] firmware/Devices/*.[ch]; then exit 1; fi
+	@if grep -En '^[[:space:]]*#[[:space:]]*include.*(board_io|pressure_cycle|sensor_check|inputs\.h)' firmware/Devices/*.[ch]; then exit 1; fi
+
+$(TEST_DIR)/sensors_test: $(HOST_SOURCES) $(HOST_HEADERS) Makefile
+	mkdir -p $(TEST_DIR)
+	$(HOST_CC) $(HOSTFLAGS) $(HOST_INCLUDES) $(HOST_SOURCES) -o $@
+
+$(TEST_DIR)/sensors_test_sanitized: $(HOST_SOURCES) $(HOST_HEADERS) Makefile
+	mkdir -p $(TEST_DIR)
+	$(HOST_CC) $(HOSTFLAGS) -fsanitize=address,undefined $(HOST_INCLUDES) $(HOST_SOURCES) -o $@
