@@ -1,0 +1,9 @@
+[wokwi]
+version = 1
+firmware = 'firmware.hex'
+elf = 'firmware.elf'
+vcdFile = 'controls.vcd'
+
+[[chip]]
+name = 'dial-key'
+binary = 'dial-key.chip.wasm'

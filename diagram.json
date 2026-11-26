@@ -45,7 +45,7 @@
       "top": 223,
       "left": 270,
       "attrs": {
-        "channelNames": "SCL,SDA,PA5,USART2_TX,KEY,D5,D6,D7"
+        "channelNames": "SCL,SDA,PA5,USART2_TX,KEY,ADC_ACTIVE,USART2_RX,D7"
       }
     }
   ],
@@ -150,6 +150,18 @@
       "nucleo:PC13",
       "logic:D4",
       "purple",
+      []
+    ],
+    [
+      "nucleo:PA6",
+      "logic:D5",
+      "yellow",
+      []
+    ],
+    [
+      "nucleo:PA3",
+      "logic:D6",
+      "gray",
       []
     ]
   ],

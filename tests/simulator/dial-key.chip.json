@@ -1,0 +1,6 @@
+{
+  "name": "SealSlope control stimulus",
+  "author": "Максим Гарбузюк",
+  "pins": ["DIAL", "TEST", "GND"],
+  "controls": []
+}
