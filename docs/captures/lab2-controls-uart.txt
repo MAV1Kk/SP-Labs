@@ -1,0 +1,48 @@
+BOOT SealSlope Lab02
+SELF bmp=0 id=55 adc=1 raw=0 key=0
+BMP t=116 p=97998 temp=150 ut=27892 up=66447
+PROBE addr=76 status=1
+LIVE t=1001 adc=0 median=0 limit=20 adc_n=21 bmp_n=9 key_n=0 err=0
+BMP t=1016 p=97998 temp=150 ut=27892 up=66447
+LIVE t=2001 adc=2048 median=0 limit=20 adc_n=41 bmp_n=19 key_n=0 err=0
+BMP t=2016 p=97998 temp=150 ut=27892 up=66447
+LIVE t=3001 adc=2048 median=2048 limit=110 adc_n=61 bmp_n=29 key_n=0 err=0
+BMP t=3016 p=97998 temp=150 ut=27892 up=66447
+LIVE t=4001 adc=4095 median=2048 limit=110 adc_n=81 bmp_n=39 key_n=0 err=0
+BMP t=4016 p=97998 temp=150 ut=27892 up=66447
+KEY t=4851 event=1
+LIVE t=5001 adc=4095 median=4095 limit=200 adc_n=101 bmp_n=49 key_n=1 err=0
+BMP t=5016 p=97998 temp=150 ut=27892 up=66447
+LIVE t=6001 adc=2048 median=4095 limit=200 adc_n=121 bmp_n=59 key_n=1 err=0
+BMP t=6016 p=97998 temp=150 ut=27892 up=66447
+LIVE t=7001 adc=2048 median=2048 limit=110 adc_n=141 bmp_n=69 key_n=1 err=0
+BMP t=7016 p=97998 temp=150 ut=27892 up=66447
+KEY t=7231 event=2
+LIVE t=8001 adc=2048 median=2048 limit=110 adc_n=161 bmp_n=79 key_n=2 err=0
+BMP t=8016 p=97998 temp=150 ut=27892 up=66447
+LIVE t=9001 adc=2048 median=2048 limit=110 adc_n=181 bmp_n=89 key_n=2 err=0
+BMP t=9016 p=97998 temp=150 ut=27892 up=66447
+LIVE t=10001 adc=2048 median=2048 limit=110 adc_n=201 bmp_n=99 key_n=2 err=0
+BMP t=10016 p=97998 temp=150 ut=27892 up=66447
+LIVE t=11001 adc=2048 median=2048 limit=110 adc_n=221 bmp_n=109 key_n=2 err=0
+BMP t=11016 p=97998 temp=150 ut=27892 up=66447
+LIVE t=12001 adc=2048 median=2048 limit=110 adc_n=241 bmp_n=119 key_n=2 err=0
+BMP t=12016 p=97998 temp=150 ut=27892 up=66447
+LIVE t=13001 adc=2048 median=2048 limit=110 adc_n=261 bmp_n=129 key_n=2 err=0
+BMP t=13016 p=97998 temp=150 ut=27892 up=66447
+LIVE t=14001 adc=2048 median=2048 limit=110 adc_n=281 bmp_n=139 key_n=2 err=0
+BMP t=14016 p=97998 temp=150 ut=27892 up=66447
+LIVE t=15001 adc=2048 median=2048 limit=110 adc_n=301 bmp_n=149 key_n=2 err=0
+BMP t=15016 p=97998 temp=150 ut=27892 up=66447
+LIVE t=16001 adc=2048 median=2048 limit=110 adc_n=321 bmp_n=159 key_n=2 err=0
+BMP t=16016 p=97998 temp=150 ut=27892 up=66447
+LIVE t=17001 adc=2048 median=2048 limit=110 adc_n=341 bmp_n=169 key_n=2 err=0
+BMP t=17016 p=97998 temp=150 ut=27892 up=66447
+LIVE t=18001 adc=2048 median=2048 limit=110 adc_n=361 bmp_n=179 key_n=2 err=0
+BMP t=18016 p=97998 temp=150 ut=27892 up=66447
+LIVE t=19001 adc=2048 median=2048 limit=110 adc_n=381 bmp_n=189 key_n=2 err=0
+BMP t=19016 p=97998 temp=150 ut=27892 up=66447
+LIVE t=20001 adc=2048 median=2048 limit=110 adc_n=401 bmp_n=199 key_n=2 err=0
+BMP t=20016 p=97998 temp=150 ut=27892 up=66447
+LIVE t=21001 adc=2048 median=2048 limit=110 adc_n=421 bmp_n=209 key_n=2 err=0
+BMP t=21016 p=97998 temp=150 ut=27892 up=66447
