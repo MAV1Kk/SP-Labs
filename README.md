@@ -2,11 +2,11 @@
 
 Навчальний стенд для оцінювання спаду тиску в камері. Плата NUCLEO-C031C6, STM32 HAL. Автор — Гарбузюк Максим Вікторович, ІО-36.
 
-## Збірка та стенд ЛР2
+## Збірка і запуск ЛР3
 
-1. Запустіть Docker і виконайте `make build` із кореня репозиторію. Результати — `firmware/build/firmware.elf`, `firmware.hex` та `firmware.bin`.
-2. Відкрийте корінь репозиторію у VS Code з Wokwi. Виконайте **Wokwi: Start Simulator**. Після зміни прошивки перезапустіть симуляцію, щоб завантажити оновлений HEX.
-3. UART Logger (USART2, 115200 8N1) показує `SELF`, виміри `BMP` і стан `LIVE`. TEST перемикає PA5 після антибрязкоту. Команда `X` перевіряє помилкову адресу 0x76. Після Stop захоплення зберігається в `wokwi.vcd`.
+1. Виконайте `make build` із кореня репозиторію з працюючим Docker і Python 3. Результати ELF, HEX, BIN та HEX із порожніми сторінками модельного журналу зберігаються у `firmware/build`.
+2. Відкрийте корінь у VS Code з Wokwi. Виконайте **Wokwi: Start Simulator**. Після успішного `SENSOR … ready=1` натисніть TEST або надішліть `START`.
+3. `STATUS` показує стан і межу, `CANCEL` скасовує сеанс, `DUMP` експортує до 32 записів. Після Stop VCD зберігається в `wokwi.vcd`.
 
 Конфігурацію CubeMX збережено у `firmware/firmware.ioc`. [Вимоги](docs/PRD.md), [компоненти](docs/hardware-components.md), [план](docs/lab-plan.md).
 
@@ -14,4 +14,6 @@
 
 ## Перевірки
 
-Команда `make test sanitize` запускає хостові тести. [Розводка](docs/pinout.md), [шари](docs/architecture.md), [записи](docs/captures/lab2.md), [контрольна схема](tests/simulator/README.md).
+[Задачі та сценарії ЛР3](docs/tasks.md) · [Базова лінія](docs/baseline-lab4.md). Команда `make test sanitize` запускає хостові тести. [Розводка](docs/pinout.md), [шари](docs/architecture.md), [записи](docs/captures/lab2.md), [контрольна схема](tests/simulator/README.md).
+
+[Звіт ЛР3 і файли вимірювань](docs/lab3-report.md)
