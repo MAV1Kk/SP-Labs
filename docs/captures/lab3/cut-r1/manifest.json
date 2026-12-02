@@ -1,0 +1,11 @@
+{
+  "firmware": {
+    "firmware.elf": "bbb3cb76d773721138fc5add6fdfdec25334f641a7eb1f077c55ed74005bc4a1",
+    "firmware.hex": "86aebb65ddbf3c4a29e509cb9c4a9c35db6000430c97453fc24cc8d66890415d"
+  },
+  "file_sha256": {
+    "diagram.json": "34f7d06f8447a291369e78f6683912c44e639642cbd986509448cbc96b3f3588",
+    "wokwi.toml": "61906618293e63fb0c3d889d8ee5858e34a99e7a452ff3c4e9d883d224128ad8"
+  },
+  "native_vcd_sha256": "89d6607501bc0c88527905976be65ad69eab4368678ca0b725c6022ec9d7beb2"
+}
