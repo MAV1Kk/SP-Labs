@@ -22,7 +22,8 @@
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 
-#include "sensor_check.h"
+#include "seal_loop.h"
+#include "board_io.h"
 
 /* USER CODE END Includes */
 
@@ -78,6 +79,7 @@ int main(void)
   /* MCU Configuration--------------------------------------------------------*/
 
   /* Reset of all peripherals, Initializes the Flash interface and the Systick. */
+  board_paint_stack();
   HAL_Init();
 
   /* USER CODE BEGIN Init */
@@ -96,7 +98,7 @@ int main(void)
   MX_USART2_UART_Init();
   MX_ADC1_Init();
   /* USER CODE BEGIN 2 */
-  sensor_check_run();
+  seal_loop_run();
   /* USER CODE END 2 */
 
   while (1)

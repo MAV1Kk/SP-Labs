@@ -39,10 +39,13 @@ C_SOURCES =  \
 Core/Src/main.c \
 App/inputs.c \
 App/pressure_cycle.c \
-App/sensor_check.c \
+App/seal_loop.c \
+App/trial.c \
+App/journal.c \
 Devices/bmp180.c \
 Platform/board_io.c \
 Platform/pressure_bus.c \
+Platform/journal_flash.c \
 Core/Src/stm32c0xx_it.c \
 Core/Src/stm32c0xx_hal_msp.c \
 Core/Src/syscalls.c \
@@ -116,6 +119,10 @@ C_DEFS =  \
 -DUSE_HAL_DRIVER \
 -DSTM32C031xx
 
+ifneq ($(BUILD_ID),)
+C_DEFS += -DBUILD_ID=\"$(BUILD_ID)\"
+endif
+
 
 # AS includes
 AS_INCLUDES = 
@@ -155,7 +162,7 @@ LDSCRIPT = STM32C031C6Tx_FLASH.ld
 # libraries
 LIBS = -lc -lm -lnosys 
 LIBDIR = 
-LDFLAGS = $(MCU) -specs=nano.specs -T$(LDSCRIPT) $(LIBDIR) $(LIBS) -Wl,-Map=$(BUILD_DIR)/$(TARGET).map,--cref -Wl,--gc-sections
+LDFLAGS = $(MCU) -specs=nano.specs -T$(LDSCRIPT) $(LIBDIR) $(LIBS) -Wl,-Map=$(BUILD_DIR)/$(TARGET).map,--cref -Wl,--gc-sections -Wl,--print-memory-usage
 
 # default action: build all
 all: $(BUILD_DIR)/$(TARGET).elf $(BUILD_DIR)/$(TARGET).hex $(BUILD_DIR)/$(TARGET).bin
@@ -171,8 +178,8 @@ vpath %.c $(sort $(dir $(C_SOURCES)))
 OBJECTS += $(addprefix $(BUILD_DIR)/,$(notdir $(ASM_SOURCES:.s=.o)))
 vpath %.s $(sort $(dir $(ASM_SOURCES)))
 
-APPLICATION_OBJECTS = $(addprefix $(BUILD_DIR)/,main.o inputs.o pressure_cycle.o sensor_check.o bmp180.o board_io.o pressure_bus.o)
-$(APPLICATION_OBJECTS): CFLAGS += -Wextra
+APPLICATION_OBJECTS = $(addprefix $(BUILD_DIR)/,main.o inputs.o pressure_cycle.o seal_loop.o trial.o journal.o bmp180.o board_io.o pressure_bus.o journal_flash.o)
+$(APPLICATION_OBJECTS): CFLAGS += -Wextra -fstack-usage
 
 $(BUILD_DIR)/%.o: %.c Makefile | $(BUILD_DIR) 
 	$(CC) -c $(CFLAGS) -Wa,-a,-ad,-alms=$(BUILD_DIR)/$(notdir $(<:.c=.lst)) $< -o $@

@@ -1,4 +1,5 @@
 IMAGE ?= stm32c0-wokwi-build:local
+BUILD_ID ?= sealslope-lab3-r1
 
 .PHONY: image build clean
 
@@ -8,7 +9,8 @@ image:
 build: image
 	docker run --rm -v "$(CURDIR):/workspace" -w /workspace \
 		--user "$(shell id -u):$(shell id -g)" $(IMAGE) \
-		make -C firmware all
+		make -C firmware all BUILD_ID="$(BUILD_ID)"
+	python3 tools/seed_journal.py firmware/build/firmware.hex firmware/build/wokwi-blank.hex
 
 clean:
 	$(MAKE) -C firmware clean
@@ -22,11 +24,13 @@ TEST_DIR = build-host
 
 .PHONY: test sanitize check-layers
 
-test: check-layers $(TEST_DIR)/sensors_test
+test: check-layers $(TEST_DIR)/sensors_test $(TEST_DIR)/product_test
 	$(TEST_DIR)/sensors_test
+	$(TEST_DIR)/product_test
 
-sanitize: check-layers $(TEST_DIR)/sensors_test_sanitized
+sanitize: check-layers $(TEST_DIR)/sensors_test_sanitized $(TEST_DIR)/product_test_sanitized
 	$(TEST_DIR)/sensors_test_sanitized
+	$(TEST_DIR)/product_test_sanitized
 
 check-layers:
 	@if grep -En '^[[:space:]]*#[[:space:]]*include.*(stm32|\<main\.h\>)' firmware/App/*.[ch] firmware/Devices/*.[ch]; then exit 1; fi
@@ -39,3 +43,14 @@ $(TEST_DIR)/sensors_test: $(HOST_SOURCES) $(HOST_HEADERS) Makefile
 $(TEST_DIR)/sensors_test_sanitized: $(HOST_SOURCES) $(HOST_HEADERS) Makefile
 	mkdir -p $(TEST_DIR)
 	$(HOST_CC) $(HOSTFLAGS) -fsanitize=address,undefined $(HOST_INCLUDES) $(HOST_SOURCES) -o $@
+
+PRODUCT_SOURCES = tests/product_test.c firmware/App/trial.c firmware/App/journal.c
+
+
+$(TEST_DIR)/product_test: $(PRODUCT_SOURCES) $(HOST_HEADERS) Makefile
+	mkdir -p $(TEST_DIR)
+	$(HOST_CC) $(HOSTFLAGS) $(HOST_INCLUDES) $(PRODUCT_SOURCES) -o $@
+
+$(TEST_DIR)/product_test_sanitized: $(PRODUCT_SOURCES) $(HOST_HEADERS) Makefile
+	mkdir -p $(TEST_DIR)
+	$(HOST_CC) $(HOSTFLAGS) -fsanitize=address,undefined $(HOST_INCLUDES) $(PRODUCT_SOURCES) -o $@

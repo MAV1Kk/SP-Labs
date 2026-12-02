@@ -154,6 +154,12 @@ void EXTI4_15_IRQHandler(void)
   /* USER CODE END EXTI4_15_IRQn 1 */
 }
 
-/* USER CODE BEGIN 1 */
 
+/* USER CODE BEGIN 1 */
+#include "board_io.h"
+
+void USART2_IRQHandler(void)
+{
+  board_console_irq();
+}
 /* USER CODE END 1 */

@@ -15,7 +15,7 @@ bool pressure_cycle_update(PressureCycle *cycle, uint32_t (*now_ms)(void), Press
     Bmp180Status status;
     if (cycle->phase == PRESSURE_IDLE) {
         if (!time_reached(now, cycle->next_release)) return false;
-        cycle->sample_time = cycle->next_release;
+        cycle->sample_time = now;
         do {
             cycle->next_release += PRESSURE_PERIOD_MS;
         } while (time_reached(now, cycle->next_release));

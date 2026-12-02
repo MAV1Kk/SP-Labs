@@ -77,3 +77,9 @@ void *_sbrk(ptrdiff_t incr)
 
   return (void *)prev_heap_end;
 }
+
+uint32_t board_heap_bytes(void)
+{
+  extern uint8_t _end;
+  return __sbrk_heap_end == NULL ? 0u : (uint32_t)(__sbrk_heap_end - &_end);
+}
