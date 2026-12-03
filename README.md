@@ -4,7 +4,7 @@
 
 ## Збірка і запуск ЛР3
 
-1. Виконайте `make build` із кореня репозиторію з працюючим Docker і Python 3. Результати ELF, HEX, BIN та HEX із порожніми сторінками модельного журналу зберігаються у `firmware/build`.
+1. Виконайте `make build` із кореня репозиторію з працюючим Docker і Python 3. Результати ELF, HEX, BIN та HEX із порожніми сторінками модельного журналу зберігаються у `firmware/build-rtos-1000-0-2-0`.
 2. Відкрийте корінь у VS Code з Wokwi. Виконайте **Wokwi: Start Simulator**. Після успішного `SENSOR … ready=1` натисніть TEST або надішліть `START`.
 3. `STATUS` показує стан і межу, `CANCEL` скасовує сеанс, `DUMP` експортує до 32 записів. Після Stop VCD зберігається в `wokwi.vcd`.
 
@@ -17,3 +17,5 @@
 [Задачі та сценарії ЛР3](docs/tasks.md) · [Базова лінія](docs/baseline-lab4.md). Команда `make test sanitize` запускає хостові тести. [Розводка](docs/pinout.md), [шари](docs/architecture.md), [записи](docs/captures/lab2.md), [контрольна схема](tests/simulator/README.md).
 
 [Звіт ЛР3 і файли вимірювань](docs/lab3-report.md)
+
+[Архітектура FreeRTOS і варіанти збірки](docs/rtos-design.md)
