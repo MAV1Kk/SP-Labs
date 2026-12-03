@@ -119,6 +119,8 @@ def collect(connection, args, out, max_host, running, key):
                 if close_from is None and last >= deadline_ms:
                     close_from = last
                     transmit((b'STATS\nSTATUS\nDUMP\n' if args.mode != 's1' else b'STATS\nSTATUS\n'), 'final-checks')
+                    if args.diagnostics:
+                        transmit(b'TASKS\n', 'rtos-stats')
             if time.monotonic() - last_change > 95:
                 raise RuntimeError('MCU LIVE output stopped for 95 seconds')
             if args.mode == 's3' and first is not None and last is not None and close_from is None:
@@ -159,6 +161,7 @@ def main():
     parser.add_argument('--mode', choices=('s1', 's2', 's3', 'ramp', 'restart', 'rehearsal'), required=True)
     parser.add_argument('--seconds', type=int, required=True)
     parser.add_argument('--pages', action='store_true')
+    parser.add_argument('--diagnostics', action='store_true', help='Request TASKS after the measured window')
     args = parser.parse_args()
     if args.seconds <= 0:
         parser.error('--seconds must be positive')
