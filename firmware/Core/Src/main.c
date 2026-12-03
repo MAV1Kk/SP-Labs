@@ -98,7 +98,12 @@ int main(void)
   MX_USART2_UART_Init();
   MX_ADC1_Init();
   /* USER CODE BEGIN 2 */
+#if defined(SEAL_EXPERIMENT) && SEAL_EXPERIMENT
+  extern void seal_experiment_run(void);
+  seal_experiment_run();
+#else
   seal_loop_run();
+#endif
   /* USER CODE END 2 */
 
   while (1)

@@ -30,6 +30,11 @@ OPT = -Og
 #######################################
 # Build path
 BUILD_DIR = build
+SCHEDULER ?= bare
+TICK_HZ ?= 1000
+HEAP_TEST ?= 0
+STACK_CHECK ?= 2
+EXPERIMENT ?= 0
 
 ######################################
 # source
@@ -69,6 +74,19 @@ Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c_ex.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c \
 Core/Src/system_stm32c0xx.c  
+
+ifneq ($(SCHEDULER),bare)
+RTOS = Middlewares/FreeRTOS
+CM0 = $(RTOS)/portable/GCC/ARM_CM0
+C_SOURCES += $(RTOS)/tasks.c $(RTOS)/queue.c $(RTOS)/list.c $(CM0)/port.c $(CM0)/portasm.c RTOS/seal_rtos.c
+ifneq ($(EXPERIMENT),0)
+C_SOURCES += RTOS/rtos_experiment.c
+endif
+ifneq ($(HEAP_TEST),0)
+C_SOURCES += $(RTOS)/portable/MemMang/heap_4.c
+endif
+OPT = -Os
+endif
 
 # ASM sources
 ASM_SOURCES =  \
@@ -138,6 +156,11 @@ C_INCLUDES =  \
 -IDrivers/CMSIS/Device/ST/STM32C0xx/Include \
 -IDrivers/CMSIS/Include
 
+ifneq ($(SCHEDULER),bare)
+C_INCLUDES += -IRTOS -I$(RTOS)/include -I$(CM0)
+C_DEFS += -DSEAL_RTOS -DSEAL_TICK_HZ=$(TICK_HZ) -DSEAL_HEAP_TEST=$(HEAP_TEST) -DSEAL_STACK_CHECK=$(STACK_CHECK) -DSEAL_EXPERIMENT=$(EXPERIMENT)
+endif
+
 
 # compile gcc flags
 ASFLAGS = $(MCU) $(AS_DEFS) $(AS_INCLUDES) $(OPT) -Wall -fdata-sections -ffunction-sections
@@ -178,8 +201,11 @@ vpath %.c $(sort $(dir $(C_SOURCES)))
 OBJECTS += $(addprefix $(BUILD_DIR)/,$(notdir $(ASM_SOURCES:.s=.o)))
 vpath %.s $(sort $(dir $(ASM_SOURCES)))
 
-APPLICATION_OBJECTS = $(addprefix $(BUILD_DIR)/,main.o inputs.o pressure_cycle.o seal_loop.o trial.o journal.o bmp180.o board_io.o pressure_bus.o journal_flash.o)
+APPLICATION_OBJECTS = $(addprefix $(BUILD_DIR)/,main.o inputs.o pressure_cycle.o seal_loop.o trial.o journal.o bmp180.o board_io.o pressure_bus.o journal_flash.o seal_rtos.o rtos_experiment.o)
 $(APPLICATION_OBJECTS): CFLAGS += -Wextra -fstack-usage
+ifneq ($(SCHEDULER),bare)
+$(BUILD_DIR)/port.o: CFLAGS += -DSysTick_Handler=xPortSysTickHandler
+endif
 
 $(BUILD_DIR)/%.o: %.c Makefile | $(BUILD_DIR) 
 	$(CC) -c $(CFLAGS) -Wa,-a,-ad,-alms=$(BUILD_DIR)/$(notdir $(<:.c=.lst)) $< -o $@

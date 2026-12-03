@@ -4,3 +4,5 @@ wokwi.vcd
 *.swp
 
 build-host/
+
+firmware/build-*/

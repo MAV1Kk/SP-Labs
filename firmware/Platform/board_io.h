@@ -24,6 +24,10 @@ void board_paint_stack(void);
 bool board_adc_prepare(void);
 bool board_adc_read(uint16_t *value);
 bool board_console_receive(uint8_t *byte);
+#ifdef SEAL_RTOS
+uint32_t board_console_tx_dropped(void);
+bool board_console_room(uint16_t bytes);
+#endif
 void board_console_write(const char *line, uint16_t length);
 
 #endif

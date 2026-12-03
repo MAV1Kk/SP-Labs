@@ -52,8 +52,43 @@ bool board_adc_read(uint16_t *value)
     return status == HAL_OK;
 }
 
+#ifdef SEAL_RTOS
+#define TX_SIZE 2048u
+static uint8_t output[TX_SIZE];
+static volatile uint16_t tx_read, tx_write;
+static uint32_t tx_dropped;
+static bool tx_async;
+
+bool board_console_room(uint16_t bytes)
+{
+    return bytes < ((tx_read - tx_write - 1u) & (TX_SIZE - 1u)) + 1u;
+}
+
+uint32_t board_console_tx_dropped(void)
+{
+    return tx_dropped;
+}
+#endif
+
 void board_console_write(const char *line, uint16_t length)
 {
+#ifdef SEAL_RTOS
+    if (tx_async) {
+        if (!board_console_room(length)) {
+            ++tx_dropped;
+            return;
+        }
+        uint16_t next = tx_write;
+        for (uint16_t i = 0; i < length; ++i) {
+            output[next] = (uint8_t)line[i];
+            next = (next + 1u) & (TX_SIZE - 1u);
+        }
+        __DMB();
+        tx_write = next;
+        SET_BIT(huart2.Instance->CR1, USART_CR1_TXEIE_TXFNFIE);
+        return;
+    }
+#endif
     (void)HAL_UART_Transmit(&huart2, (const uint8_t *)line, length, 15u);
 }
 
@@ -98,6 +133,9 @@ static bool irq_receive;
 void board_console_prepare(void)
 {
     irq_receive = true;
+#ifdef SEAL_RTOS
+    tx_async = true;
+#endif
     HAL_NVIC_SetPriority(USART2_IRQn, 2, 0);
     HAL_NVIC_EnableIRQ(USART2_IRQn);
     __HAL_UART_ENABLE_IT(&huart2, UART_IT_RXNE);
@@ -109,6 +147,12 @@ void board_console_irq(void)
         ++rx_overruns;
         __HAL_UART_CLEAR_OREFLAG(&huart2);
     }
+#if defined(SEAL_EXPERIMENT) && SEAL_EXPERIMENT == 1
+    if (__HAL_UART_GET_FLAG(&huart2, UART_FLAG_RXNE)) {
+        extern void seal_experiment_uart_irq(void);
+        seal_experiment_uart_irq();
+    }
+#endif
     while (__HAL_UART_GET_FLAG(&huart2, UART_FLAG_RXNE)) {
         uint8_t next = (rx_write + 1u) % RX_SIZE;
         uint8_t byte = (uint8_t)huart2.Instance->RDR;
@@ -119,6 +163,17 @@ void board_console_irq(void)
             rx_write = next;
         }
     }
+#ifdef SEAL_RTOS
+    if ((huart2.Instance->CR1 & USART_CR1_TXEIE_TXFNFIE) &&
+        (huart2.Instance->ISR & USART_ISR_TXE_TXFNF)) {
+        if (tx_read != tx_write) {
+            huart2.Instance->TDR = output[tx_read];
+            tx_read = (tx_read + 1u) & (TX_SIZE - 1u);
+        } else {
+            CLEAR_BIT(huart2.Instance->CR1, USART_CR1_TXEIE_TXFNFIE);
+        }
+    }
+#endif
 }
 
 uint32_t board_console_overruns(void) { return rx_overruns; }

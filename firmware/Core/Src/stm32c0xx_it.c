@@ -96,6 +96,7 @@ void HardFault_Handler(void)
 /**
   * @brief This function handles System service call via SWI instruction.
   */
+#ifndef SEAL_RTOS
 void SVC_Handler(void)
 {
   /* USER CODE BEGIN SVC_IRQn 0 */
@@ -119,6 +120,10 @@ void PendSV_Handler(void)
   /* USER CODE END PendSV_IRQn 1 */
 }
 
+#else
+#include "seal_rtos.h"
+#endif
+
 /**
   * @brief This function handles System tick timer.
   */
@@ -127,6 +132,12 @@ void SysTick_Handler(void)
   /* USER CODE BEGIN SysTick_IRQn 0 */
 
   /* USER CODE END SysTick_IRQn 0 */
+#ifdef SEAL_RTOS
+  if (seal_kernel_active()) {
+    seal_tick_irq();
+    return;
+  }
+#endif
   HAL_IncTick();
   /* USER CODE BEGIN SysTick_IRQn 1 */
 
