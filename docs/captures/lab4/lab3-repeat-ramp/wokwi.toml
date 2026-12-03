@@ -1,0 +1,10 @@
+[wokwi]
+version = 1
+firmware = 'firmware/firmware.hex'
+elf = 'firmware/firmware.elf'
+rfc2217ServerPort = 48915
+vcdFile = 'native.vcd'
+
+[[chip]]
+name = 'pressure-sequence'
+binary = 'pressure-sequence.chip.wasm'

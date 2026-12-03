@@ -1,0 +1,20 @@
+{
+  "valid": true,
+  "elf_sha256": "c17e202b7d61e011eb2676037356ac98c37a8957ea966e9e9aa01bde80932909",
+  "mode": "s2",
+  "required_ms": 3600000,
+  "first_ms": 1010,
+  "last_ms": 3605010,
+  "elapsed_mcu_ms": 3604000,
+  "boot_count": 1,
+  "gaps": [],
+  "live_count": 3605,
+  "results": 40,
+  "stored": 40,
+  "dump_end": "DUMP_END t=3601786 n=32",
+  "page_export": true,
+  "at_utc": "2026-12-04T14:23:13.641996+00:00",
+  "native_vcd_bytes": 2580214,
+  "native_vcd_sha256": "ffd0f224a6c21884353a56673625e6a879259ef93af1d9c693059e5537c82818",
+  "code_status": 0
+}

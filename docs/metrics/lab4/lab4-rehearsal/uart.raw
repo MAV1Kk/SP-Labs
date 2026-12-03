@@ -1,0 +1,562 @@
+BOOT SealSlope Lab04 build=sealslope-lab4-1000 journal=0
+FIRST t=140 p=103999 temp=230 adc=2050
+SENSOR t=330 ready=1 status=0
+LIVE t=1011 p=103999 temp=230 a=20 b=9 e=0 k=0 store=0 se=0 slot=1010
+LOAD busy=74418 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=2011 p=103999 temp=230 a=40 b=19 e=0 k=0 store=0 se=0 slot=2010
+LOAD busy=71521 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=3011 p=103999 temp=230 a=60 b=29 e=0 k=0 store=0 se=0 slot=3010
+LOAD busy=71564 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=4011 p=103999 temp=230 a=80 b=39 e=0 k=0 store=0 se=0 slot=4010
+LOAD busy=71625 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=4121 cmd=START ok=1
+LIVE t=5011 p=103999 temp=230 a=100 b=49 e=0 k=0 store=0 se=0 slot=5010
+LOAD busy=72010 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=6011 p=103999 temp=230 a=120 b=59 e=0 k=0 store=0 se=0 slot=6010
+LOAD busy=71617 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=7011 p=103999 temp=230 a=140 b=69 e=0 k=0 store=0 se=0 slot=7010
+LOAD busy=71687 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=8011 p=103999 temp=230 a=160 b=79 e=0 k=0 store=0 se=0 slot=8010
+LOAD busy=71617 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=9011 p=103999 temp=230 a=180 b=89 e=0 k=0 store=0 se=0 slot=9010
+LOAD busy=71578 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=9047 cmd=STATUS state=2 ready=1 adc=2050 limit=110 locked=110
+LIVE t=10011 p=103999 temp=230 a=200 b=99 e=0 k=0 store=0 se=0 slot=10010
+LOAD busy=72555 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=11011 p=103999 temp=230 a=220 b=109 e=0 k=0 store=0 se=0 slot=11010
+LOAD busy=71662 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=12011 p=103999 temp=230 a=240 b=119 e=0 k=0 store=0 se=0 slot=12010
+LOAD busy=71694 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=13011 p=103999 temp=230 a=260 b=129 e=0 k=0 store=0 se=0 slot=13010
+LOAD busy=71660 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=14011 p=103999 temp=230 a=280 b=139 e=0 k=0 store=0 se=0 slot=14010
+LOAD busy=71693 mk=0 ma=0 mb=0 ore=0 drop=0
+RESULT t=14121 trial=1 reference=103999 slope=0 residual=0 valid=79 limit=110 result=PASS why=limit
+STORE t=14138 id=1 ok=1 n=1
+LIVE t=15011 p=103999 temp=230 a=300 b=149 e=0 k=0 store=1 se=0 slot=15010
+LOAD busy=86382 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=16011 p=103999 temp=230 a=320 b=159 e=0 k=0 store=1 se=0 slot=16010
+LOAD busy=71704 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=17011 p=103999 temp=230 a=340 b=169 e=0 k=0 store=1 se=0 slot=17010
+LOAD busy=71651 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=18011 p=103999 temp=230 a=360 b=179 e=0 k=0 store=1 se=0 slot=18010
+LOAD busy=71711 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=19011 p=103999 temp=230 a=380 b=189 e=0 k=0 store=1 se=0 slot=19010
+LOAD busy=71705 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=20011 p=103999 temp=230 a=400 b=199 e=0 k=0 store=1 se=0 slot=20010
+LOAD busy=71722 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=21011 p=103999 temp=230 a=420 b=209 e=0 k=0 store=1 se=0 slot=21010
+LOAD busy=71729 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=22011 p=103999 temp=230 a=440 b=219 e=0 k=0 store=1 se=0 slot=22010
+LOAD busy=71768 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=23011 p=103999 temp=230 a=460 b=229 e=0 k=0 store=1 se=0 slot=23010
+LOAD busy=71769 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=24011 p=103999 temp=230 a=480 b=239 e=0 k=0 store=1 se=0 slot=24010
+LOAD busy=71740 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=25011 p=103999 temp=230 a=500 b=249 e=0 k=0 store=1 se=0 slot=25010
+LOAD busy=71738 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=26011 p=103999 temp=230 a=520 b=259 e=0 k=0 store=1 se=0 slot=26010
+LOAD busy=71755 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=27011 p=103999 temp=230 a=540 b=269 e=0 k=0 store=1 se=0 slot=27010
+LOAD busy=71777 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=28011 p=103999 temp=230 a=560 b=279 e=0 k=0 store=1 se=0 slot=28010
+LOAD busy=71770 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=29011 p=103999 temp=230 a=580 b=289 e=0 k=0 store=1 se=0 slot=29010
+LOAD busy=71758 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=30011 p=103999 temp=230 a=600 b=299 e=0 k=0 store=1 se=0 slot=30010
+LOAD busy=71766 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=31011 p=103999 temp=230 a=620 b=309 e=0 k=0 store=1 se=0 slot=31010
+LOAD busy=71784 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=32011 p=103999 temp=230 a=640 b=319 e=0 k=0 store=1 se=0 slot=32010
+LOAD busy=71765 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=33011 p=103999 temp=230 a=660 b=329 e=0 k=0 store=1 se=0 slot=33010
+LOAD busy=71575 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=34011 p=103999 temp=230 a=680 b=339 e=0 k=0 store=1 se=0 slot=34010
+LOAD busy=71675 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=35011 p=103999 temp=230 a=700 b=349 e=0 k=0 store=1 se=0 slot=35010
+LOAD busy=71748 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=36011 p=103999 temp=230 a=720 b=359 e=0 k=0 store=1 se=0 slot=36010
+LOAD busy=71765 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=37011 p=103999 temp=230 a=740 b=369 e=0 k=0 store=1 se=0 slot=37010
+LOAD busy=71769 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=38011 p=103999 temp=230 a=760 b=379 e=0 k=0 store=1 se=0 slot=38010
+LOAD busy=71759 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=39011 p=103999 temp=230 a=780 b=389 e=0 k=0 store=1 se=0 slot=39010
+LOAD busy=71773 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=40011 p=103999 temp=230 a=800 b=399 e=0 k=0 store=1 se=0 slot=40010
+LOAD busy=71782 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=41011 p=103999 temp=230 a=820 b=409 e=0 k=0 store=1 se=0 slot=41010
+LOAD busy=71756 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=42011 p=103999 temp=230 a=840 b=419 e=0 k=0 store=1 se=0 slot=42010
+LOAD busy=71783 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=43011 p=103999 temp=230 a=860 b=429 e=0 k=0 store=1 se=0 slot=43010
+LOAD busy=71784 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=44011 p=103999 temp=230 a=880 b=439 e=0 k=0 store=1 se=0 slot=44010
+LOAD busy=71778 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=45011 p=103999 temp=230 a=900 b=449 e=0 k=0 store=1 se=0 slot=45010
+LOAD busy=71782 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=46011 p=103999 temp=230 a=920 b=459 e=0 k=0 store=1 se=0 slot=46010
+LOAD busy=71794 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=47011 p=103999 temp=230 a=940 b=469 e=0 k=0 store=1 se=0 slot=47010
+LOAD busy=71778 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=48011 p=103999 temp=230 a=960 b=479 e=0 k=0 store=1 se=0 slot=48010
+LOAD busy=71792 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=49011 p=103999 temp=230 a=980 b=489 e=0 k=0 store=1 se=0 slot=49010
+LOAD busy=71805 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=50011 p=103999 temp=230 a=1000 b=499 e=0 k=0 store=1 se=0 slot=50010
+LOAD busy=71786 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=51011 p=103999 temp=230 a=1020 b=509 e=0 k=0 store=1 se=0 slot=51010
+LOAD busy=71793 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=52011 p=103999 temp=230 a=1040 b=519 e=0 k=0 store=1 se=0 slot=52010
+LOAD busy=71825 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=53011 p=103999 temp=230 a=1060 b=529 e=0 k=0 store=1 se=0 slot=53010
+LOAD busy=71780 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=54011 p=103999 temp=230 a=1080 b=539 e=0 k=0 store=1 se=0 slot=54010
+LOAD busy=71786 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=55011 p=103999 temp=230 a=1100 b=549 e=0 k=0 store=1 se=0 slot=55010
+LOAD busy=71812 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=56011 p=103999 temp=230 a=1120 b=559 e=0 k=0 store=1 se=0 slot=56010
+LOAD busy=71822 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=57011 p=103999 temp=230 a=1140 b=569 e=0 k=0 store=1 se=0 slot=57010
+LOAD busy=71804 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=58011 p=103999 temp=230 a=1160 b=579 e=0 k=0 store=1 se=0 slot=58010
+LOAD busy=71797 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=59011 p=103999 temp=230 a=1180 b=589 e=0 k=0 store=1 se=0 slot=59010
+LOAD busy=71810 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=60011 p=103999 temp=230 a=1200 b=599 e=0 k=0 store=1 se=0 slot=60010
+LOAD busy=71812 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=61011 p=103999 temp=230 a=1220 b=609 e=0 k=0 store=1 se=0 slot=61010
+LOAD busy=71825 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=62011 p=103999 temp=230 a=1240 b=619 e=0 k=0 store=1 se=0 slot=62010
+LOAD busy=71838 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=63011 p=103999 temp=230 a=1260 b=629 e=0 k=0 store=1 se=0 slot=63010
+LOAD busy=71806 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=64011 p=103999 temp=230 a=1280 b=639 e=0 k=0 store=1 se=0 slot=64010
+LOAD busy=71829 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=65011 p=103999 temp=230 a=1300 b=649 e=0 k=0 store=1 se=0 slot=65010
+LOAD busy=71743 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=66011 p=103999 temp=230 a=1320 b=659 e=0 k=0 store=1 se=0 slot=66010
+LOAD busy=71703 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=67011 p=103999 temp=230 a=1340 b=669 e=0 k=0 store=1 se=0 slot=67010
+LOAD busy=71722 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=68011 p=103999 temp=230 a=1360 b=679 e=0 k=0 store=1 se=0 slot=68010
+LOAD busy=71778 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=69011 p=103999 temp=230 a=1380 b=689 e=0 k=0 store=1 se=0 slot=69010
+LOAD busy=71774 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=70011 p=103999 temp=230 a=1400 b=699 e=0 k=0 store=1 se=0 slot=70010
+LOAD busy=71820 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=71011 p=103999 temp=230 a=1420 b=709 e=0 k=0 store=1 se=0 slot=71010
+LOAD busy=71825 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=72011 p=103999 temp=230 a=1440 b=719 e=0 k=0 store=1 se=0 slot=72010
+LOAD busy=71837 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=73011 p=103999 temp=230 a=1460 b=729 e=0 k=0 store=1 se=0 slot=73010
+LOAD busy=71790 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=74011 p=103999 temp=230 a=1480 b=739 e=0 k=0 store=1 se=0 slot=74010
+LOAD busy=71797 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=75011 p=103999 temp=230 a=1500 b=749 e=0 k=0 store=1 se=0 slot=75010
+LOAD busy=71818 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=76011 p=103999 temp=230 a=1520 b=759 e=0 k=0 store=1 se=0 slot=76010
+LOAD busy=71844 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=77011 p=103999 temp=230 a=1540 b=769 e=0 k=0 store=1 se=0 slot=77010
+LOAD busy=71823 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=78011 p=103999 temp=230 a=1560 b=779 e=0 k=0 store=1 se=0 slot=78010
+LOAD busy=71777 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=79011 p=103999 temp=230 a=1580 b=789 e=0 k=0 store=1 se=0 slot=79010
+LOAD busy=71823 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=80011 p=103999 temp=230 a=1600 b=799 e=0 k=0 store=1 se=0 slot=80010
+LOAD busy=71813 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=81011 p=103999 temp=230 a=1620 b=809 e=0 k=0 store=1 se=0 slot=81010
+LOAD busy=71811 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=82011 p=103999 temp=230 a=1640 b=819 e=0 k=0 store=1 se=0 slot=82010
+LOAD busy=71836 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=83011 p=103999 temp=230 a=1660 b=829 e=0 k=0 store=1 se=0 slot=83010
+LOAD busy=71808 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=84011 p=103999 temp=230 a=1680 b=839 e=0 k=0 store=1 se=0 slot=84010
+LOAD busy=71815 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=85011 p=103999 temp=230 a=1700 b=849 e=0 k=0 store=1 se=0 slot=85010
+LOAD busy=71813 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=86011 p=103999 temp=230 a=1720 b=859 e=0 k=0 store=1 se=0 slot=86010
+LOAD busy=71830 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=87011 p=103999 temp=230 a=1740 b=869 e=0 k=0 store=1 se=0 slot=87010
+LOAD busy=71802 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=88011 p=103999 temp=230 a=1760 b=879 e=0 k=0 store=1 se=0 slot=88010
+LOAD busy=71857 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=89011 p=103999 temp=230 a=1780 b=889 e=0 k=0 store=1 se=0 slot=89010
+LOAD busy=71827 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=90011 p=103999 temp=230 a=1800 b=899 e=0 k=0 store=1 se=0 slot=90010
+LOAD busy=71811 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=91011 p=103999 temp=230 a=1820 b=909 e=0 k=0 store=1 se=0 slot=91010
+LOAD busy=71834 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=92011 p=103999 temp=230 a=1840 b=919 e=0 k=0 store=1 se=0 slot=92010
+LOAD busy=71818 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=93011 p=103999 temp=230 a=1860 b=929 e=0 k=0 store=1 se=0 slot=93010
+LOAD busy=71817 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=94011 p=103999 temp=230 a=1880 b=939 e=0 k=0 store=1 se=0 slot=94010
+LOAD busy=71849 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=94139 cmd=START ok=1
+LIVE t=95011 p=103999 temp=230 a=1900 b=949 e=0 k=0 store=1 se=0 slot=95010
+LOAD busy=72365 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=96011 p=103999 temp=230 a=1920 b=959 e=0 k=0 store=1 se=0 slot=96010
+LOAD busy=71822 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=97011 p=103999 temp=230 a=1940 b=969 e=0 k=0 store=1 se=0 slot=97010
+LOAD busy=71880 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=98011 p=103999 temp=230 a=1960 b=979 e=0 k=0 store=1 se=0 slot=98010
+LOAD busy=71819 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=99011 p=103999 temp=230 a=1980 b=989 e=0 k=0 store=1 se=0 slot=99010
+LOAD busy=71811 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=99057 cmd=STATUS state=2 ready=1 adc=2050 limit=110 locked=110
+LIVE t=100011 p=103999 temp=230 a=2000 b=999 e=0 k=0 store=1 se=0 slot=100010
+LOAD busy=72831 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=101011 p=103999 temp=230 a=2020 b=1009 e=0 k=0 store=1 se=0 slot=101010
+LOAD busy=71866 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=102011 p=103999 temp=230 a=2040 b=1019 e=0 k=0 store=1 se=0 slot=102010
+LOAD busy=71878 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=103011 p=103999 temp=230 a=2060 b=1029 e=0 k=0 store=1 se=0 slot=103010
+LOAD busy=71882 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=104011 p=103999 temp=230 a=2080 b=1039 e=0 k=0 store=1 se=0 slot=104010
+LOAD busy=71859 mk=0 ma=0 mb=0 ore=0 drop=0
+RESULT t=104139 trial=2 reference=103999 slope=0 residual=0 valid=80 limit=110 result=PASS why=limit
+STORE t=104153 id=2 ok=1 n=2
+LIVE t=105011 p=103999 temp=230 a=2100 b=1049 e=0 k=0 store=2 se=0 slot=105010
+LOAD busy=83905 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=106011 p=103999 temp=230 a=2120 b=1059 e=0 k=0 store=2 se=0 slot=106010
+LOAD busy=71879 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=107011 p=103999 temp=230 a=2140 b=1069 e=0 k=0 store=2 se=0 slot=107010
+LOAD busy=71876 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=108011 p=103999 temp=230 a=2160 b=1079 e=0 k=0 store=2 se=0 slot=108010
+LOAD busy=71874 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=109011 p=103999 temp=230 a=2180 b=1089 e=0 k=0 store=2 se=0 slot=109010
+LOAD busy=71883 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=110011 p=103999 temp=230 a=2200 b=1099 e=0 k=0 store=2 se=0 slot=110010
+LOAD busy=71862 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=111011 p=103999 temp=230 a=2220 b=1109 e=0 k=0 store=2 se=0 slot=111010
+LOAD busy=71881 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=112011 p=103999 temp=230 a=2240 b=1119 e=0 k=0 store=2 se=0 slot=112010
+LOAD busy=71896 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=113011 p=103999 temp=230 a=2260 b=1129 e=0 k=0 store=2 se=0 slot=113010
+LOAD busy=71873 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=114011 p=103999 temp=230 a=2280 b=1139 e=0 k=0 store=2 se=0 slot=114010
+LOAD busy=71870 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=115011 p=103999 temp=230 a=2300 b=1149 e=0 k=0 store=2 se=0 slot=115010
+LOAD busy=71881 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=116011 p=103999 temp=230 a=2320 b=1159 e=0 k=0 store=2 se=0 slot=116010
+LOAD busy=71882 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=117011 p=103999 temp=230 a=2340 b=1169 e=0 k=0 store=2 se=0 slot=117010
+LOAD busy=71873 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=118011 p=103999 temp=230 a=2360 b=1179 e=0 k=0 store=2 se=0 slot=118010
+LOAD busy=71888 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=119011 p=103999 temp=230 a=2380 b=1189 e=0 k=0 store=2 se=0 slot=119010
+LOAD busy=71894 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=120011 p=103999 temp=230 a=2400 b=1199 e=0 k=0 store=2 se=0 slot=120010
+LOAD busy=71889 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=121011 p=103999 temp=230 a=2420 b=1209 e=0 k=0 store=2 se=0 slot=121010
+LOAD busy=71872 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=122011 p=103999 temp=230 a=2440 b=1219 e=0 k=0 store=2 se=0 slot=122010
+LOAD busy=71879 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=123011 p=103999 temp=230 a=2460 b=1229 e=0 k=0 store=2 se=0 slot=123010
+LOAD busy=71878 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=124011 p=103999 temp=230 a=2480 b=1239 e=0 k=0 store=2 se=0 slot=124010
+LOAD busy=71889 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=125011 p=103999 temp=230 a=2500 b=1249 e=0 k=0 store=2 se=0 slot=125010
+LOAD busy=71893 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=126011 p=103999 temp=230 a=2520 b=1259 e=0 k=0 store=2 se=0 slot=126010
+LOAD busy=71876 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=127011 p=103999 temp=230 a=2540 b=1269 e=0 k=0 store=2 se=0 slot=127010
+LOAD busy=71897 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=128011 p=103999 temp=230 a=2560 b=1279 e=0 k=0 store=2 se=0 slot=128010
+LOAD busy=71890 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=129011 p=103999 temp=230 a=2580 b=1289 e=0 k=0 store=2 se=0 slot=129010
+LOAD busy=71790 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=130011 p=103999 temp=230 a=2600 b=1299 e=0 k=0 store=2 se=0 slot=130010
+LOAD busy=71840 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=131011 p=103999 temp=230 a=2620 b=1309 e=0 k=0 store=2 se=0 slot=131010
+LOAD busy=71824 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=132011 p=103999 temp=230 a=2640 b=1319 e=0 k=0 store=2 se=0 slot=132010
+LOAD busy=71821 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=133011 p=103999 temp=230 a=2660 b=1329 e=0 k=0 store=2 se=0 slot=133010
+LOAD busy=71834 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=134011 p=103999 temp=230 a=2680 b=1339 e=0 k=0 store=2 se=0 slot=134010
+LOAD busy=71850 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=135011 p=103999 temp=230 a=2700 b=1349 e=0 k=0 store=2 se=0 slot=135010
+LOAD busy=71839 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=136011 p=103999 temp=230 a=2720 b=1359 e=0 k=0 store=2 se=0 slot=136010
+LOAD busy=71854 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=137011 p=103999 temp=230 a=2740 b=1369 e=0 k=0 store=2 se=0 slot=137010
+LOAD busy=71866 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=138011 p=103999 temp=230 a=2760 b=1379 e=0 k=0 store=2 se=0 slot=138010
+LOAD busy=71875 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=139011 p=103999 temp=230 a=2780 b=1389 e=0 k=0 store=2 se=0 slot=139010
+LOAD busy=71883 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=140011 p=103999 temp=230 a=2800 b=1399 e=0 k=0 store=2 se=0 slot=140010
+LOAD busy=71892 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=141011 p=103999 temp=230 a=2820 b=1409 e=0 k=0 store=2 se=0 slot=141010
+LOAD busy=71876 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=142011 p=103999 temp=230 a=2840 b=1419 e=0 k=0 store=2 se=0 slot=142010
+LOAD busy=71893 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=143011 p=103999 temp=230 a=2860 b=1429 e=0 k=0 store=2 se=0 slot=143010
+LOAD busy=71884 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=144011 p=103999 temp=230 a=2880 b=1439 e=0 k=0 store=2 se=0 slot=144010
+LOAD busy=71907 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=145011 p=103999 temp=230 a=2900 b=1449 e=0 k=0 store=2 se=0 slot=145010
+LOAD busy=71892 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=146011 p=103999 temp=230 a=2920 b=1459 e=0 k=0 store=2 se=0 slot=146010
+LOAD busy=71888 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=147011 p=103999 temp=230 a=2940 b=1469 e=0 k=0 store=2 se=0 slot=147010
+LOAD busy=71888 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=148011 p=103999 temp=230 a=2960 b=1479 e=0 k=0 store=2 se=0 slot=148010
+LOAD busy=71900 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=149011 p=103999 temp=230 a=2980 b=1489 e=0 k=0 store=2 se=0 slot=149010
+LOAD busy=71901 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=150011 p=103999 temp=230 a=3000 b=1499 e=0 k=0 store=2 se=0 slot=150010
+LOAD busy=71886 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=151011 p=103999 temp=230 a=3020 b=1509 e=0 k=0 store=2 se=0 slot=151010
+LOAD busy=71905 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=152011 p=103999 temp=230 a=3040 b=1519 e=0 k=0 store=2 se=0 slot=152010
+LOAD busy=71889 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=153011 p=103999 temp=230 a=3060 b=1529 e=0 k=0 store=2 se=0 slot=153010
+LOAD busy=71890 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=154011 p=103999 temp=230 a=3080 b=1539 e=0 k=0 store=2 se=0 slot=154010
+LOAD busy=71898 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=155011 p=103999 temp=230 a=3100 b=1549 e=0 k=0 store=2 se=0 slot=155010
+LOAD busy=71891 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=156011 p=103999 temp=230 a=3120 b=1559 e=0 k=0 store=2 se=0 slot=156010
+LOAD busy=71885 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=157011 p=103999 temp=230 a=3140 b=1569 e=0 k=0 store=2 se=0 slot=157010
+LOAD busy=71898 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=158011 p=103999 temp=230 a=3160 b=1579 e=0 k=0 store=2 se=0 slot=158010
+LOAD busy=71890 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=159011 p=103999 temp=230 a=3180 b=1589 e=0 k=0 store=2 se=0 slot=159010
+LOAD busy=71885 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=160011 p=103999 temp=230 a=3200 b=1599 e=0 k=0 store=2 se=0 slot=160010
+LOAD busy=71908 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=161011 p=103999 temp=230 a=3220 b=1609 e=0 k=0 store=2 se=0 slot=161010
+LOAD busy=71900 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=162011 p=103999 temp=230 a=3240 b=1619 e=0 k=0 store=2 se=0 slot=162010
+LOAD busy=71927 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=163011 p=103999 temp=230 a=3260 b=1629 e=0 k=0 store=2 se=0 slot=163010
+LOAD busy=71933 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=164011 p=103999 temp=230 a=3280 b=1639 e=0 k=0 store=2 se=0 slot=164010
+LOAD busy=71932 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=165011 p=103999 temp=230 a=3300 b=1649 e=0 k=0 store=2 se=0 slot=165010
+LOAD busy=71900 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=166011 p=103999 temp=230 a=3320 b=1659 e=0 k=0 store=2 se=0 slot=166010
+LOAD busy=71921 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=167011 p=103999 temp=230 a=3340 b=1669 e=0 k=0 store=2 se=0 slot=167010
+LOAD busy=71928 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=168011 p=103999 temp=230 a=3360 b=1679 e=0 k=0 store=2 se=0 slot=168010
+LOAD busy=71927 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=169011 p=103999 temp=230 a=3380 b=1689 e=0 k=0 store=2 se=0 slot=169010
+LOAD busy=71898 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=170011 p=103999 temp=230 a=3400 b=1699 e=0 k=0 store=2 se=0 slot=170010
+LOAD busy=71891 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=171011 p=103999 temp=230 a=3420 b=1709 e=0 k=0 store=2 se=0 slot=171010
+LOAD busy=71925 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=172011 p=103999 temp=230 a=3440 b=1719 e=0 k=0 store=2 se=0 slot=172010
+LOAD busy=71918 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=173011 p=103999 temp=230 a=3460 b=1729 e=0 k=0 store=2 se=0 slot=173010
+LOAD busy=71920 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=174011 p=103999 temp=230 a=3480 b=1739 e=0 k=0 store=2 se=0 slot=174010
+LOAD busy=71929 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=175011 p=103999 temp=230 a=3500 b=1749 e=0 k=0 store=2 se=0 slot=175010
+LOAD busy=71926 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=176011 p=103999 temp=230 a=3520 b=1759 e=0 k=0 store=2 se=0 slot=176010
+LOAD busy=71915 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=177011 p=103999 temp=230 a=3540 b=1769 e=0 k=0 store=2 se=0 slot=177010
+LOAD busy=71913 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=178011 p=103999 temp=230 a=3560 b=1779 e=0 k=0 store=2 se=0 slot=178010
+LOAD busy=71936 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=179011 p=103999 temp=230 a=3580 b=1789 e=0 k=0 store=2 se=0 slot=179010
+LOAD busy=71929 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=180011 p=103999 temp=230 a=3600 b=1799 e=0 k=0 store=2 se=0 slot=180010
+LOAD busy=71920 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=181011 p=103999 temp=230 a=3620 b=1809 e=0 k=0 store=2 se=0 slot=181010
+LOAD busy=71904 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=182011 p=103999 temp=230 a=3640 b=1819 e=0 k=0 store=2 se=0 slot=182010
+LOAD busy=71918 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=183011 p=103999 temp=230 a=3660 b=1829 e=0 k=0 store=2 se=0 slot=183010
+LOAD busy=71917 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=184011 p=103999 temp=230 a=3680 b=1839 e=0 k=0 store=2 se=0 slot=184010
+LOAD busy=71947 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=185011 p=103999 temp=230 a=3700 b=1849 e=0 k=0 store=2 se=0 slot=185010
+LOAD busy=71935 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=186011 p=103999 temp=230 a=3720 b=1859 e=0 k=0 store=2 se=0 slot=186010
+LOAD busy=71906 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=187011 p=103999 temp=230 a=3740 b=1869 e=0 k=0 store=2 se=0 slot=187010
+LOAD busy=71915 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=188011 p=103999 temp=230 a=3760 b=1879 e=0 k=0 store=2 se=0 slot=188010
+LOAD busy=71921 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=189011 p=103999 temp=230 a=3780 b=1889 e=0 k=0 store=2 se=0 slot=189010
+LOAD busy=71922 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=190011 p=103999 temp=230 a=3800 b=1899 e=0 k=0 store=2 se=0 slot=190010
+LOAD busy=71935 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=191011 p=103999 temp=230 a=3820 b=1909 e=0 k=0 store=2 se=0 slot=191010
+LOAD busy=71946 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=192011 p=103999 temp=230 a=3840 b=1919 e=0 k=0 store=2 se=0 slot=192010
+LOAD busy=71907 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=193011 p=103999 temp=230 a=3860 b=1929 e=0 k=0 store=2 se=0 slot=193010
+LOAD busy=71912 mk=0 ma=0 mb=0 ore=0 drop=0
+STAT name=key unit=us n=38618 min=13 avg=20 max=30
+STAT name=adc unit=us n=3862 min=167 avg=167 max=182
+STAT name=bmp unit=us n=5790 min=1064 avg=2075 max=11119
+STAT name=trial unit=us n=4 min=56 avg=5603 max=12518
+STAT name=journal unit=us n=8 min=82 avg=275 max=882
+STAT name=uart unit=us n=201 min=29 avg=2207 max=2375
+STAT name=loop unit=us n=181084 min=75 avg=83 max=14494
+STAT name=key_period unit=ms n=38619 min=5 avg=5 max=5
+STAT name=adc_period unit=ms n=3861 min=50 avg=50 max=50
+STAT name=bmp_period unit=ms n=1929 min=100 avg=100 max=100
+MEM stack=404 heap=0
+ACK t=193111 cmd=STATUS state=0 ready=1 adc=2050 limit=110 locked=110
+ACK t=193114 cmd=DUMP ok=1 n=2
+TASK name=Seal cpu_us=31544098 window_us=193102339 prio=2
+STACK task=Seal free_min_words=73
+TASK name=IDLE cpu_us=142740985 window_us=193102339 prio=0
+STACK task=IDLE free_min_words=76
+TASK name=Pressure cpu_us=13066391 window_us=193102339 prio=3
+STACK task=Pressure free_min_words=79
+TASK name=Input cpu_us=5746763 window_us=193102339 prio=4
+STACK task=Input free_min_words=73
+STACK msp_used_bytes=404
+HEAP os_total=0 os_used=0
+TICK n=193117 total_us=7781687 max_us=76 hz=1000
+QSTAT input_drop=0 sample_drop=0 tx_drop=0 input_peak=1 pressure_peak=1
+ENTRY t=193114 trial=1 reference=103999 slope=0 residual=0 valid=79 limit=110 result=PASS why=limit
+ENTRY t=193145 trial=2 reference=103999 slope=0 residual=0 valid=80 limit=110 result=PASS why=limit
+DUMP_END t=193165 n=2
+PAGE off=0 data=31504c53010000003f9601000000000000004f00e6006e000100000045e75361
+PAGE off=32 data=31504c53020000003f9601000000000000005000e6006e00010000000894e8ef
+PAGE off=64 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=96 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=128 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=160 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=192 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=224 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=256 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=288 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=320 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=352 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=384 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=416 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=448 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=480 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=512 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=544 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=576 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=608 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=640 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=672 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=704 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=736 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=768 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=800 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=832 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=864 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=896 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=928 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=960 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=992 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1024 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1056 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1088 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1120 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1152 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1184 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1216 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1248 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1280 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1312 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1344 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1376 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1408 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1440 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1472 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1504 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1536 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1568 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1600 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1632 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1664 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1696 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1728 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1760 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1792 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1824 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1856 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1888 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1920 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1952 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=1984 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2016 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2048 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2080 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2112 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2144 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2176 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2208 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2240 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2272 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2304 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2336 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2368 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2400 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2432 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2464 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2496 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2528 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2560 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2592 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2624 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2656 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2688 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2720 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2752 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2784 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2816 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2848 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2880 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2912 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=2944 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+LIVE t=194011 p=103999 temp=230 a=3880 b=1939 e=0 k=0 store=2 se=0 slot=194010
+LOAD busy=184403 mk=0 ma=0 mb=0 ore=0 drop=0
+PAGE off=2976 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3008 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3040 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3072 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3104 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3136 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3168 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3200 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3232 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3264 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3296 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3328 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3360 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3392 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3424 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3456 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3488 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3520 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3552 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3584 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3616 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3648 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3680 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3712 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3744 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3776 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3808 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3840 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3872 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3904 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3936 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=3968 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=4000 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=4032 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE off=4064 data=ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+PAGE_END
+LIVE t=195011 p=103999 temp=230 a=3900 b=1949 e=0 k=0 store=2 se=0 slot=195010
+LOAD busy=102256 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=196011 p=103999 temp=230 a=3920 b=1959 e=0 k=0 store=2 se=0 slot=196010
+LOAD busy=71941 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=197011 p=103999 temp=230 a=3940 b=1969 e=0 k=0 store=2 se=0 slot=197010
+LOAD busy=71931 mk=0 ma=0 mb=0 ore=0 drop=0

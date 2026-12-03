@@ -1,0 +1,7 @@
+{"mcu_live_ms": 4010, "host": "2026-12-04T13:06:38.312923+00:00", "kind": "nominal-start", "hex": "53544152540a"}
+{"mcu_live_ms": 9010, "host": "2026-12-04T13:06:43.239168+00:00", "kind": "observe-hold", "hex": "5354415455530a"}
+{"mcu_live_ms": 94010, "host": "2026-12-04T13:08:08.336690+00:00", "kind": "nominal-start", "hex": "53544152540a"}
+{"mcu_live_ms": 99010, "host": "2026-12-04T13:08:13.249250+00:00", "kind": "observe-hold", "hex": "5354415455530a"}
+{"mcu_live_ms": 193010, "host": "2026-12-04T13:09:47.287024+00:00", "kind": "final-checks", "hex": "53544154530a5354415455530a44554d500a"}
+{"mcu_live_ms": 193010, "host": "2026-12-04T13:09:47.287120+00:00", "kind": "rtos-stats", "hex": "5441534b530a"}
+{"mcu_live_ms": 193010, "host": "2026-12-04T13:09:47.545254+00:00", "kind": "readback-physical-journal", "hex": "50414745530a"}

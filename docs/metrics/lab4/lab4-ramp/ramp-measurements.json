@@ -1,0 +1,81 @@
+{
+  "samples": 1029,
+  "trials": [
+    {
+      "trial": 1,
+      "start_ms": 1851.08225,
+      "reference_mean": 104000.8,
+      "n": 80,
+      "rate_pa_s": -59.94979527319816,
+      "rms_pa": 0.49821898493911987,
+      "temperature_range_dC": 0,
+      "first_result_byte_ms": 11867.5315,
+      "end_to_report_ms": 16.449249999999665,
+      "firmware_result": "RESULT t=11847 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit"
+    },
+    {
+      "trial": 2,
+      "start_ms": 15850.79055,
+      "reference_mean": 104000.7,
+      "n": 80,
+      "rate_pa_s": -159.98774536152357,
+      "rms_pa": 0.6498428385179281,
+      "temperature_range_dC": 0,
+      "first_result_byte_ms": 25867.54735,
+      "end_to_report_ms": 16.75680000000102,
+      "firmware_result": "RESULT t=25847 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit"
+    },
+    {
+      "trial": 3,
+      "start_ms": 29850.499625,
+      "reference_mean": 104000.8,
+      "n": 80,
+      "rate_pa_s": -59.93854455369738,
+      "rms_pa": 0.42881045122562494,
+      "temperature_range_dC": 10,
+      "first_result_byte_ms": 39866.95375,
+      "end_to_report_ms": 16.454125000000204,
+      "firmware_result": "RESULT t=39847 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature"
+    },
+    {
+      "trial": 4,
+      "start_ms": 43850.2075,
+      "reference_mean": 104000.8,
+      "n": 80,
+      "rate_pa_s": -60.58307227519585,
+      "rms_pa": 114.03600048719636,
+      "temperature_range_dC": 0,
+      "first_result_byte_ms": 53866.809275,
+      "end_to_report_ms": 16.601775000002817,
+      "firmware_result": "RESULT t=53847 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual"
+    }
+  ],
+  "wrong_id_read_ms": [
+    90012.71775,
+    90112.71575,
+    90212.71375,
+    90312.71275,
+    90412.710775,
+    90512.70875,
+    90612.70525,
+    90712.70325,
+    90812.70125
+  ],
+  "nack_ms": [
+    113.9399,
+    213.9378,
+    313.936975,
+    62012.6483,
+    62112.649475,
+    62212.6474,
+    62312.6453,
+    62412.641975,
+    62512.6399,
+    62612.6378,
+    89512.07525,
+    89612.07525,
+    89712.07425,
+    89812.07225,
+    89912.070275
+  ]
+}

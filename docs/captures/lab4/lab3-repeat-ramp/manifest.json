@@ -1,0 +1,11 @@
+{
+  "inputs_sha256": {
+    "diagram.json": "1258fcf28654075e55951ccad0d783b663cb784c7c75a15105ba244a455075b5",
+    "pressure-sequence.chip.wasm": "dcbfb891f7db0167f1ad0bc0fa929f5056a159c7980529ccdf13007b2c7f3897",
+    "pressure-sequence.chip.json": "5bc0bccda755fbc173f3c08f7f9b94b6a27e1a795425faef75800cfc770b8297",
+    "wokwi.toml": "34ce85b682f8560bc6035ef83605330a6dfa9a65dd91a47e3fc927f6de41b28e",
+    "firmware/firmware.elf": "bbb3cb76d773721138fc5add6fdfdec25334f641a7eb1f077c55ed74005bc4a1",
+    "firmware/firmware.hex": "956a1bd4eded9658fc2c68c38b665d49c3e57bf54665f526538ac1f611ffe5a1"
+  },
+  "vcd_sha256": "588b38c56c721a0c90c96d270815ffcfb984fd8e3ba06ade0fc3ef246b5305ab"
+}

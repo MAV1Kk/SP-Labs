@@ -1,0 +1,11 @@
+App/seal_loop.c:86:14:append_decimal	48	static
+App/seal_loop.c:181:13:add_period	20	static
+App/seal_loop.c:198:13:do_action	8	static
+App/seal_loop.c:137:13:log_line	176	static
+App/seal_loop.c:335:13:print_timing	48	static
+App/seal_loop.c:190:13:emit_result	80	static
+App/seal_loop.c:159:13:service_time	24	static
+App/seal_loop.c:505:13:core_task	216	static
+App/seal_loop.c:492:13:pressure_task	56	static
+App/seal_loop.c:480:13:input_task	56	static
+App/seal_loop.c:546:6:seal_loop_run	72	static

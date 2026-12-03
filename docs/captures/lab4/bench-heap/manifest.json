@@ -1,0 +1,9 @@
+{
+  "inputs_sha256": {
+    "diagram.json": "44724e188e26ef94e73c66411bf6a9b3504a03e751ccb2df694e9a88bd290c8e",
+    "wokwi.toml": "9c5abf8c85ae24a1b1cba5045128c836ac9afa3d151e64c74e55d259fb86b813",
+    "firmware/firmware.elf": "133d74764243dd60b7a1f2ecb5d3c50c46e924717bccb1b50ffde630f45a8fb0",
+    "firmware/firmware.hex": "e4809a31fdcbc3663e6ef0e93a9d31fdddcbebd9553af28a5b615acd7bd31e6a"
+  },
+  "vcd_sha256": "705a017b25a926f28e17ceceb88d0992c2ed950bbdc76a8efaad73004ae95e75"
+}

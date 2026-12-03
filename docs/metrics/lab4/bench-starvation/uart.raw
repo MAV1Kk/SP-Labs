@@ -1,0 +1,4 @@
+BOOT SealSlope OS experiment
+BENCH kind=starve-low-releases i=0 start=0 end=0 us=0
+BENCH kind=recovery-low-releases i=0 start=30 end=230 us=200
+BENCH_DONE

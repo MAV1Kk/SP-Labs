@@ -1,0 +1,242 @@
+{
+  "span_vcd_ms": 195218.33975,
+  "live_first": {
+    "t": 1011,
+    "p": 103999,
+    "temp": 230,
+    "a": 20,
+    "b": 9,
+    "e": 0,
+    "k": 0,
+    "store": 0,
+    "se": 0,
+    "slot": 1010
+  },
+  "live_last": {
+    "t": 213011,
+    "p": 103999,
+    "temp": 230,
+    "a": 4260,
+    "b": 2129,
+    "e": 0,
+    "k": 0,
+    "store": 0,
+    "se": 0,
+    "slot": 213010
+  },
+  "busy_us": {
+    "n": 213,
+    "min": 71521,
+    "avg": 71946.971831,
+    "median": 71854,
+    "p99": 71950,
+    "max": 93028
+  },
+  "load_last": {
+    "busy": 71922,
+    "mk": 0,
+    "ma": 0,
+    "mb": 0,
+    "ore": 0,
+    "drop": 0
+  },
+  "stats": [
+    {
+      "name": "key",
+      "unit": "us",
+      "n": 41828,
+      "min": 13,
+      "avg": 20,
+      "max": 30
+    },
+    {
+      "name": "adc",
+      "unit": "us",
+      "n": 4183,
+      "min": 167,
+      "avg": 167,
+      "max": 178
+    },
+    {
+      "name": "bmp",
+      "unit": "us",
+      "n": 6273,
+      "min": 1064,
+      "avg": 2074,
+      "max": 11119
+    },
+    {
+      "name": "trial",
+      "unit": "us",
+      "n": 0,
+      "min": 0,
+      "avg": 0,
+      "max": 0
+    },
+    {
+      "name": "journal",
+      "unit": "us",
+      "n": 0,
+      "min": 0,
+      "avg": 0,
+      "max": 0
+    },
+    {
+      "name": "uart",
+      "unit": "us",
+      "n": 209,
+      "min": 1961,
+      "avg": 2280,
+      "max": 2399
+    },
+    {
+      "name": "loop",
+      "unit": "us",
+      "n": 196162,
+      "min": 75,
+      "avg": 82,
+      "max": 2498
+    },
+    {
+      "name": "key_period",
+      "unit": "ms",
+      "n": 41828,
+      "min": 5,
+      "avg": 5,
+      "max": 5
+    },
+    {
+      "name": "adc_period",
+      "unit": "ms",
+      "n": 4182,
+      "min": 50,
+      "avg": 50,
+      "max": 50
+    },
+    {
+      "name": "bmp_period",
+      "unit": "ms",
+      "n": 2090,
+      "min": 100,
+      "avg": 100,
+      "max": 100
+    }
+  ],
+  "memory": [
+    {
+      "stack": 404,
+      "heap": 0
+    }
+  ],
+  "results": [],
+  "storage": [],
+  "health": [
+    {
+      "t": 330,
+      "ready": 1,
+      "status": 0
+    }
+  ],
+  "first_sample": [
+    {
+      "t": 140,
+      "p": 103999,
+      "temp": 230,
+      "adc": 2050
+    }
+  ],
+  "adc_vcd_period_ms": {
+    "n": 3902,
+    "min": 49.98345,
+    "avg": 49.998963,
+    "median": 49.99895,
+    "p99": 50.014475,
+    "max": 50.01595
+  },
+  "flash_vcd_width_us": {
+    "n": 0
+  },
+  "key_pairs": [],
+  "physical_events": 0,
+  "key_vcd_latency_ms": {
+    "n": 0
+  },
+  "keys_during_export": 0,
+  "keys_during_flash": 0,
+  "export_ms": {
+    "n": 0
+  },
+  "command_counts": {},
+  "pending_acks": {},
+  "uart_ack_latency_ms": {
+    "n": 0
+  },
+  "load_steps": [
+    {
+      "start_after_first_live_s": 140,
+      "requested_hz": 2,
+      "wire_commands": 0,
+      "paired_ack": 0,
+      "lag": {
+        "n": 0
+      }
+    },
+    {
+      "start_after_first_live_s": 155,
+      "requested_hz": 10,
+      "wire_commands": 0,
+      "paired_ack": 0,
+      "lag": {
+        "n": 0
+      }
+    },
+    {
+      "start_after_first_live_s": 171,
+      "requested_hz": 30,
+      "wire_commands": 0,
+      "paired_ack": 0,
+      "lag": {
+        "n": 0
+      }
+    },
+    {
+      "start_after_first_live_s": 186,
+      "requested_hz": 60,
+      "wire_commands": 0,
+      "paired_ack": 0,
+      "lag": {
+        "n": 0
+      }
+    },
+    {
+      "start_after_first_live_s": 201,
+      "requested_hz": 100,
+      "wire_commands": 0,
+      "paired_ack": 0,
+      "lag": {
+        "n": 0
+      }
+    },
+    {
+      "start_after_first_live_s": 217,
+      "requested_hz": 200,
+      "wire_commands": 0,
+      "paired_ack": 0,
+      "lag": {
+        "n": 0
+      }
+    }
+  ],
+  "journal": {
+    "seen_pages": 0,
+    "crc_valid": [],
+    "torn": []
+  },
+  "dump_ends": [],
+  "source_sha256": {
+    "diagram.json": "34f7d06f8447a291369e78f6683912c44e639642cbd986509448cbc96b3f3588",
+    "wokwi.toml": "82be6ad1c62ca4a78af8fa25ab0c06636514bb4b8e7668c15d8da0a2d596b33a",
+    "firmware/firmware.elf": "c17e202b7d61e011eb2676037356ac98c37a8957ea966e9e9aa01bde80932909",
+    "firmware/firmware.hex": "ff2b47e55ce6d4430c64c4f0ebefb3ab239c56088beb14aefbe897b1c4dc8a1b"
+  }
+}

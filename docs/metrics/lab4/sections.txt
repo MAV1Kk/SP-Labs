@@ -1,0 +1,23 @@
+firmware/build-rtos-1000-0-2-0/firmware.elf  :
+section               size        addr
+.isr_vector            192   134217728
+.text                23424   134217920
+.RamFunc                56   134241344
+.rodata               1572   134241400
+.ARM                     8   134242972
+.init_array              4   134242980
+.fini_array              4   134242984
+.data                   20   536870912
+.bss                  8172   536870936
+._user_heap_stack     1540   536879108
+.ARM.attributes         40           0
+.comment                51           0
+.debug_info         132402           0
+.debug_abbrev        22006           0
+.debug_loc           77807           0
+.debug_aranges        4400           0
+.debug_ranges         8432           0
+.debug_line          79742           0
+.debug_str           26917           0
+.debug_frame         10604           0
+Total               397393

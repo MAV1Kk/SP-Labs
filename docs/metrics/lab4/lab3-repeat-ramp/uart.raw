@@ -1,0 +1,256 @@
+BOOT SealSlope Lab03 build=sealslope-lab3-r1 journal=0
+FIRST t=449 p=104001 temp=230 adc=1820
+SENSOR t=634 ready=1 status=0
+LIVE t=1012 p=104001 temp=230 a=21 b=6 e=3 k=0 store=0 se=0 slot=1011
+LOAD busy=87869 mk=5 ma=0 mb=0 ore=0 drop=0
+KEY t=1846 n=1 action=START accepted=1 candidate=1816
+LIVE t=2011 p=104001 temp=230 a=40 b=16 e=3 k=1 store=0 se=0 slot=2011
+LOAD busy=116660 mk=7 ma=0 mb=0 ore=0 drop=0
+LIVE t=3011 p=104001 temp=230 a=60 b=26 e=3 k=1 store=0 se=0 slot=3011
+LOAD busy=112518 mk=9 ma=0 mb=0 ore=0 drop=0
+LIVE t=4012 p=103993 temp=230 a=80 b=36 e=3 k=1 store=0 se=0 slot=4011
+LOAD busy=114191 mk=11 ma=0 mb=0 ore=0 drop=0
+LIVE t=5011 p=103933 temp=230 a=100 b=46 e=3 k=1 store=0 se=0 slot=5011
+LOAD busy=111025 mk=14 ma=0 mb=0 ore=0 drop=0
+LIVE t=6012 p=103873 temp=230 a=120 b=56 e=3 k=1 store=0 se=0 slot=6011
+LOAD busy=114378 mk=16 ma=0 mb=0 ore=0 drop=0
+LIVE t=7011 p=103813 temp=230 a=140 b=66 e=3 k=1 store=0 se=0 slot=7011
+LOAD busy=111161 mk=19 ma=0 mb=0 ore=0 drop=0
+LIVE t=8011 p=103753 temp=230 a=160 b=76 e=3 k=1 store=0 se=0 slot=8011
+LOAD busy=112773 mk=21 ma=0 mb=0 ore=0 drop=0
+LIVE t=9012 p=103694 temp=230 a=180 b=86 e=3 k=1 store=0 se=0 slot=9011
+LOAD busy=114376 mk=23 ma=0 mb=0 ore=0 drop=0
+LIVE t=10012 p=103634 temp=230 a=200 b=96 e=3 k=1 store=0 se=0 slot=10011
+LOAD busy=112743 mk=26 ma=0 mb=0 ore=0 drop=0
+LIVE t=11011 p=103573 temp=230 a=220 b=106 e=3 k=1 store=0 se=0 slot=11011
+LOAD busy=111389 mk=29 ma=0 mb=0 ore=0 drop=0
+RESULT t=11846 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+STORE t=11875 id=1 ok=1 n=1
+LIVE t=12011 p=103513 temp=230 a=240 b=116 e=3 k=1 store=1 se=0 slot=12011
+LOAD busy=141940 mk=35 ma=0 mb=0 ore=0 drop=0
+LIVE t=13011 p=104001 temp=230 a=260 b=126 e=3 k=1 store=1 se=0 slot=13011
+LOAD busy=113002 mk=37 ma=0 mb=0 ore=0 drop=0
+LIVE t=14011 p=104001 temp=230 a=280 b=136 e=3 k=1 store=1 se=0 slot=14011
+LOAD busy=112994 mk=39 ma=0 mb=0 ore=0 drop=0
+LIVE t=15011 p=104001 temp=230 a=300 b=146 e=3 k=1 store=1 se=0 slot=15011
+LOAD busy=112988 mk=41 ma=0 mb=0 ore=0 drop=0
+KEY t=15846 n=2 action=START accepted=1 candidate=15816
+LIVE t=16011 p=104001 temp=230 a=320 b=156 e=3 k=2 store=1 se=0 slot=16011
+LOAD busy=119441 mk=43 ma=0 mb=0 ore=0 drop=0
+LIVE t=17011 p=104001 temp=230 a=340 b=166 e=3 k=2 store=1 se=0 slot=17011
+LOAD busy=113097 mk=45 ma=0 mb=0 ore=0 drop=0
+LIVE t=18011 p=103981 temp=230 a=360 b=176 e=3 k=2 store=1 se=0 slot=18011
+LOAD busy=113144 mk=47 ma=0 mb=0 ore=0 drop=0
+LIVE t=19012 p=103822 temp=230 a=381 b=186 e=3 k=2 store=1 se=0 slot=19011
+LOAD busy=114841 mk=49 ma=0 mb=0 ore=0 drop=0
+LIVE t=20011 p=103661 temp=230 a=400 b=196 e=3 k=2 store=1 se=0 slot=20011
+LOAD busy=111396 mk=51 ma=0 mb=0 ore=0 drop=0
+LIVE t=21012 p=103501 temp=230 a=421 b=206 e=3 k=2 store=1 se=0 slot=21011
+LOAD busy=114835 mk=53 ma=0 mb=0 ore=0 drop=0
+LIVE t=22011 p=103342 temp=230 a=440 b=216 e=3 k=2 store=1 se=0 slot=22011
+LOAD busy=111360 mk=55 ma=0 mb=0 ore=0 drop=0
+LIVE t=23012 p=103182 temp=230 a=460 b=226 e=3 k=2 store=1 se=0 slot=23011
+LOAD busy=114709 mk=57 ma=0 mb=0 ore=0 drop=0
+LIVE t=24012 p=103021 temp=230 a=480 b=236 e=3 k=2 store=1 se=0 slot=24011
+LOAD busy=113101 mk=60 ma=0 mb=0 ore=0 drop=0
+LIVE t=25012 p=102861 temp=230 a=501 b=246 e=3 k=2 store=1 se=0 slot=25011
+LOAD busy=113224 mk=63 ma=0 mb=0 ore=0 drop=0
+RESULT t=25846 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+STORE t=25875 id=2 ok=1 n=2
+LIVE t=26012 p=102702 temp=230 a=521 b=256 e=3 k=2 store=2 se=0 slot=26011
+LOAD busy=142419 mk=69 ma=0 mb=0 ore=0 drop=0
+LIVE t=27012 p=104001 temp=230 a=541 b=266 e=3 k=2 store=2 se=0 slot=27011
+LOAD busy=113021 mk=71 ma=0 mb=0 ore=0 drop=0
+LIVE t=28011 p=104001 temp=230 a=560 b=276 e=3 k=2 store=2 se=0 slot=28011
+LOAD busy=111284 mk=73 ma=0 mb=0 ore=0 drop=0
+LIVE t=29011 p=104001 temp=230 a=580 b=286 e=3 k=2 store=2 se=0 slot=29011
+LOAD busy=113018 mk=75 ma=0 mb=0 ore=0 drop=0
+KEY t=29841 n=3 action=START accepted=1 candidate=29811
+LIVE t=30012 p=104001 temp=230 a=600 b=296 e=3 k=3 store=2 se=0 slot=30011
+LOAD busy=121092 mk=77 ma=0 mb=0 ore=0 drop=0
+LIVE t=31011 p=104001 temp=230 a=620 b=306 e=3 k=3 store=2 se=0 slot=31011
+LOAD busy=111512 mk=80 ma=0 mb=0 ore=0 drop=0
+LIVE t=32012 p=103993 temp=230 a=641 b=316 e=3 k=3 store=2 se=0 slot=32011
+LOAD busy=114900 mk=82 ma=0 mb=0 ore=0 drop=0
+LIVE t=33011 p=103933 temp=230 a=660 b=326 e=3 k=3 store=2 se=0 slot=33011
+LOAD busy=111388 mk=84 ma=0 mb=0 ore=0 drop=0
+LIVE t=34011 p=103873 temp=230 a=680 b=336 e=3 k=3 store=2 se=0 slot=34011
+LOAD busy=113135 mk=86 ma=0 mb=0 ore=0 drop=0
+LIVE t=35012 p=103813 temp=240 a=700 b=346 e=3 k=3 store=2 se=0 slot=35011
+LOAD busy=114707 mk=88 ma=0 mb=0 ore=0 drop=0
+LIVE t=36012 p=103753 temp=240 a=721 b=356 e=3 k=3 store=2 se=0 slot=36011
+LOAD busy=113248 mk=91 ma=0 mb=0 ore=0 drop=0
+LIVE t=37012 p=103693 temp=240 a=740 b=366 e=3 k=3 store=2 se=0 slot=37011
+LOAD busy=113003 mk=93 ma=0 mb=0 ore=0 drop=0
+LIVE t=38012 p=103633 temp=240 a=761 b=376 e=3 k=3 store=2 se=0 slot=38011
+LOAD busy=113246 mk=96 ma=0 mb=0 ore=0 drop=0
+LIVE t=39011 p=103573 temp=240 a=780 b=386 e=3 k=3 store=2 se=0 slot=39011
+LOAD busy=111408 mk=98 ma=0 mb=0 ore=0 drop=0
+RESULT t=39841 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+STORE t=39871 id=3 ok=1 n=3
+LIVE t=40012 p=103513 temp=240 a=801 b=396 e=3 k=3 store=3 se=0 slot=40011
+LOAD busy=144672 mk=104 ma=0 mb=0 ore=0 drop=0
+LIVE t=41011 p=104001 temp=230 a=820 b=406 e=3 k=3 store=3 se=0 slot=41011
+LOAD busy=111398 mk=106 ma=0 mb=0 ore=0 drop=0
+LIVE t=42012 p=104001 temp=230 a=840 b=416 e=3 k=3 store=3 se=0 slot=42011
+LOAD busy=114735 mk=108 ma=0 mb=0 ore=0 drop=0
+LIVE t=43012 p=104001 temp=230 a=861 b=426 e=3 k=3 store=3 se=0 slot=43011
+LOAD busy=113250 mk=111 ma=0 mb=0 ore=0 drop=0
+KEY t=43841 n=4 action=START accepted=1 candidate=43811
+LIVE t=44012 p=104001 temp=230 a=881 b=436 e=3 k=4 store=3 se=0 slot=44011
+LOAD busy=119628 mk=113 ma=0 mb=0 ore=0 drop=0
+LIVE t=45011 p=104001 temp=230 a=900 b=446 e=3 k=4 store=3 se=0 slot=45011
+LOAD busy=111499 mk=115 ma=0 mb=0 ore=0 drop=0
+LIVE t=46011 p=103993 temp=230 a=920 b=456 e=3 k=4 store=3 se=0 slot=46011
+LOAD busy=113274 mk=117 ma=0 mb=0 ore=0 drop=0
+LIVE t=47012 p=103933 temp=230 a=941 b=466 e=3 k=4 store=3 se=0 slot=47011
+LOAD busy=114978 mk=119 ma=0 mb=0 ore=0 drop=0
+LIVE t=48011 p=103873 temp=230 a=960 b=476 e=3 k=4 store=3 se=0 slot=48011
+LOAD busy=111518 mk=121 ma=0 mb=0 ore=0 drop=0
+LIVE t=49012 p=103813 temp=230 a=980 b=486 e=3 k=4 store=3 se=0 slot=49011
+LOAD busy=114815 mk=123 ma=0 mb=0 ore=0 drop=0
+LIVE t=50012 p=103753 temp=230 a=1001 b=496 e=3 k=4 store=3 se=0 slot=50011
+LOAD busy=113352 mk=126 ma=0 mb=0 ore=0 drop=0
+LIVE t=51012 p=103694 temp=230 a=1020 b=506 e=3 k=4 store=3 se=0 slot=51011
+LOAD busy=113189 mk=128 ma=0 mb=0 ore=0 drop=0
+LIVE t=52012 p=103634 temp=230 a=1041 b=516 e=3 k=4 store=3 se=0 slot=52011
+LOAD busy=113453 mk=131 ma=0 mb=0 ore=0 drop=0
+LIVE t=53011 p=103573 temp=230 a=1060 b=526 e=3 k=4 store=3 se=0 slot=53011
+LOAD busy=111621 mk=133 ma=0 mb=0 ore=0 drop=0
+RESULT t=53841 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+STORE t=53871 id=4 ok=1 n=4
+LIVE t=54012 p=103513 temp=230 a=1080 b=536 e=3 k=4 store=4 se=0 slot=54011
+LOAD busy=144693 mk=139 ma=0 mb=0 ore=0 drop=0
+LIVE t=55012 p=104001 temp=230 a=1101 b=546 e=3 k=4 store=4 se=0 slot=55011
+LOAD busy=113373 mk=142 ma=0 mb=0 ore=0 drop=0
+LIVE t=56011 p=104001 temp=230 a=1120 b=556 e=3 k=4 store=4 se=0 slot=56011
+LOAD busy=111509 mk=144 ma=0 mb=0 ore=0 drop=0
+LIVE t=57011 p=104001 temp=230 a=1140 b=566 e=3 k=4 store=4 se=0 slot=57011
+LOAD busy=113240 mk=146 ma=0 mb=0 ore=0 drop=0
+KEY t=57841 n=5 action=START accepted=1 candidate=57811
+LIVE t=58011 p=104001 temp=230 a=1160 b=576 e=3 k=5 store=4 se=0 slot=58011
+LOAD busy=119731 mk=148 ma=0 mb=0 ore=0 drop=0
+LIVE t=59011 p=104001 temp=230 a=1180 b=586 e=3 k=5 store=4 se=0 slot=59011
+LOAD busy=113330 mk=150 ma=0 mb=0 ore=0 drop=0
+LIVE t=60012 p=104001 temp=230 a=1200 b=596 e=3 k=5 store=4 se=0 slot=60011
+LOAD busy=114992 mk=152 ma=0 mb=0 ore=0 drop=0
+LIVE t=61012 p=104001 temp=230 a=1221 b=606 e=3 k=5 store=4 se=0 slot=61011
+LOAD busy=113451 mk=155 ma=0 mb=0 ore=0 drop=0
+LIVE t=62011 p=104001 temp=230 a=1241 b=616 e=4 k=5 store=4 se=0 slot=62011
+LOAD busy=112380 mk=157 ma=0 mb=0 ore=0 drop=0
+SENSOR t=62211 ready=0 status=1
+RESULT t=62211 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+STORE t=62228 id=5 ok=1 n=5
+SENSOR t=62934 ready=1 status=0
+LIVE t=63011 p=104001 temp=230 a=1260 b=619 e=10 k=5 store=5 se=0 slot=63011
+LOAD busy=87566 mk=163 ma=0 mb=0 ore=0 drop=0
+LIVE t=64011 p=104001 temp=230 a=1280 b=629 e=10 k=5 store=5 se=0 slot=64011
+LOAD busy=113252 mk=165 ma=0 mb=0 ore=0 drop=0
+LIVE t=65012 p=104001 temp=230 a=1301 b=639 e=10 k=5 store=5 se=0 slot=65011
+LOAD busy=115081 mk=167 ma=0 mb=0 ore=0 drop=0
+LIVE t=66012 p=104001 temp=230 a=1320 b=649 e=10 k=5 store=5 se=0 slot=66011
+LOAD busy=113221 mk=169 ma=0 mb=0 ore=0 drop=0
+LIVE t=67012 p=104001 temp=230 a=1341 b=659 e=10 k=5 store=5 se=0 slot=67011
+LOAD busy=113465 mk=172 ma=0 mb=0 ore=0 drop=0
+LIVE t=68012 p=104001 temp=230 a=1360 b=669 e=10 k=5 store=5 se=0 slot=68011
+LOAD busy=113208 mk=174 ma=0 mb=0 ore=0 drop=0
+LIVE t=69012 p=104001 temp=230 a=1381 b=679 e=10 k=5 store=5 se=0 slot=69011
+LOAD busy=113463 mk=177 ma=0 mb=0 ore=0 drop=0
+LIVE t=70012 p=104001 temp=230 a=1400 b=689 e=10 k=5 store=5 se=0 slot=70011
+LOAD busy=113221 mk=179 ma=0 mb=0 ore=0 drop=0
+LIVE t=71011 p=104001 temp=230 a=1420 b=699 e=10 k=5 store=5 se=0 slot=71011
+LOAD busy=111761 mk=182 ma=0 mb=0 ore=0 drop=0
+LIVE t=72012 p=104001 temp=230 a=1441 b=709 e=10 k=5 store=5 se=0 slot=72011
+LOAD busy=115076 mk=184 ma=0 mb=0 ore=0 drop=0
+KEY t=72641 n=6 action=START accepted=1 candidate=72611
+LIVE t=73012 p=104001 temp=230 a=1460 b=719 e=10 k=6 store=5 se=0 slot=73011
+LOAD busy=119652 mk=186 ma=0 mb=0 ore=0 drop=0
+LIVE t=74012 p=104001 temp=230 a=1480 b=729 e=10 k=6 store=5 se=0 slot=74011
+LOAD busy=113222 mk=189 ma=0 mb=0 ore=0 drop=0
+LIVE t=75011 p=104001 temp=230 a=1500 b=739 e=10 k=6 store=5 se=0 slot=75011
+LOAD busy=111778 mk=192 ma=0 mb=0 ore=0 drop=0
+KEY t=75146 n=7 action=CANCEL accepted=1 candidate=75116
+RESULT t=75146 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+STORE t=75166 id=6 ok=1 n=6
+LIVE t=76012 p=104001 temp=230 a=1520 b=749 e=10 k=7 store=6 se=0 slot=76011
+LOAD busy=134745 mk=196 ma=0 mb=0 ore=0 drop=0
+LIVE t=77011 p=104001 temp=230 a=1540 b=759 e=10 k=7 store=6 se=0 slot=77011
+LOAD busy=111742 mk=199 ma=0 mb=0 ore=0 drop=0
+LIVE t=78012 p=104001 temp=230 a=1561 b=769 e=10 k=7 store=6 se=0 slot=78011
+LOAD busy=115086 mk=201 ma=0 mb=0 ore=0 drop=0
+LIVE t=79012 p=104001 temp=230 a=1580 b=779 e=10 k=7 store=6 se=0 slot=79011
+LOAD busy=113215 mk=203 ma=0 mb=0 ore=0 drop=0
+LIVE t=80011 p=104001 temp=230 a=1600 b=789 e=10 k=7 store=6 se=0 slot=80011
+LOAD busy=111746 mk=206 ma=0 mb=0 ore=0 drop=0
+KEY t=80056 n=8 action=START accepted=1 candidate=80025
+LIVE t=81011 p=104001 temp=230 a=1620 b=799 e=10 k=8 store=6 se=0 slot=81011
+LOAD busy=119907 mk=208 ma=0 mb=0 ore=0 drop=0
+KEY t=81256 n=9 action=CANCEL accepted=1 candidate=81222
+RESULT t=81256 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+STORE t=81275 id=7 ok=1 n=7
+LIVE t=82012 p=104001 temp=230 a=1640 b=809 e=10 k=9 store=7 se=0 slot=82011
+LOAD busy=134181 mk=212 ma=0 mb=0 ore=0 drop=0
+LIVE t=83012 p=104001 temp=230 a=1661 b=819 e=10 k=9 store=7 se=0 slot=83011
+LOAD busy=113484 mk=215 ma=0 mb=0 ore=0 drop=0
+LIVE t=84012 p=104001 temp=230 a=1680 b=829 e=10 k=9 store=7 se=0 slot=84011
+LOAD busy=113229 mk=217 ma=0 mb=0 ore=0 drop=0
+LIVE t=85012 p=104001 temp=230 a=1701 b=839 e=10 k=9 store=7 se=0 slot=85011
+LOAD busy=113476 mk=220 ma=0 mb=0 ore=0 drop=0
+LIVE t=86011 p=104001 temp=230 a=1720 b=849 e=11 k=9 store=7 se=0 slot=86011
+LOAD busy=111807 mk=222 ma=0 mb=0 ore=0 drop=0
+SENSOR t=86211 ready=0 status=2
+LIVE t=87027 p=104001 temp=230 a=1740 b=849 e=20 k=9 store=7 se=0 slot=87011
+LOAD busy=42779 mk=225 ma=0 mb=0 ore=0 drop=0
+SENSOR t=87234 ready=1 status=0
+LIVE t=88011 p=104001 temp=230 a=1760 b=859 e=20 k=9 store=7 se=0 slot=88011
+LOAD busy=115307 mk=231 ma=0 mb=0 ore=0 drop=0
+LIVE t=89012 p=104001 temp=230 a=1781 b=869 e=20 k=9 store=7 se=0 slot=89011
+LOAD busy=115106 mk=233 ma=0 mb=0 ore=0 drop=0
+SENSOR t=89711 ready=0 status=1
+LIVE t=90013 p=104001 temp=230 a=1800 b=874 e=26 k=9 store=7 se=0 slot=90011
+LOAD busy=74909 mk=235 ma=0 mb=0 ore=0 drop=0
+LIVE t=91012 p=104001 temp=230 a=1821 b=875 e=34 k=9 store=7 se=0 slot=91011
+LOAD busy=63991 mk=241 ma=0 mb=0 ore=0 drop=0
+SENSOR t=91134 ready=1 status=0
+LIVE t=92011 p=104001 temp=230 a=1840 b=885 e=34 k=9 store=7 se=0 slot=92011
+LOAD busy=115223 mk=244 ma=0 mb=0 ore=0 drop=0
+LIVE t=93011 p=104001 temp=230 a=1860 b=895 e=34 k=9 store=7 se=0 slot=93011
+LOAD busy=113373 mk=246 ma=0 mb=0 ore=0 drop=0
+LIVE t=94012 p=104001 temp=230 a=1880 b=905 e=34 k=9 store=7 se=0 slot=94011
+LOAD busy=114955 mk=248 ma=0 mb=0 ore=0 drop=0
+LIVE t=95011 p=104001 temp=230 a=1900 b=915 e=34 k=9 store=7 se=0 slot=95011
+LOAD busy=111766 mk=251 ma=0 mb=0 ore=0 drop=0
+LIVE t=96011 p=104001 temp=230 a=1920 b=925 e=34 k=9 store=7 se=0 slot=96011
+LOAD busy=113383 mk=253 ma=0 mb=0 ore=0 drop=0
+LIVE t=97012 p=104001 temp=230 a=1940 b=935 e=34 k=9 store=7 se=0 slot=97011
+LOAD busy=114959 mk=255 ma=0 mb=0 ore=0 drop=0
+STAT name=key unit=us n=19169 min=14 avg=24 max=6561
+STAT name=adc unit=us n=1943 min=109 avg=118 max=123
+STAT name=bmp unit=us n=2845 min=166 avg=3068 max=16019
+STAT name=trial unit=us n=13 min=8 avg=5051 max=16539
+STAT name=journal unit=us n=28 min=72 avg=279 max=902
+STAT name=uart unit=us n=107 min=25 avg=14106 max=14934
+STAT name=loop unit=us n=865826 min=83 avg=102 max=30930
+STAT name=key_period unit=ms n=19168 min=1 avg=5 max=35
+STAT name=adc_period unit=ms n=1942 min=20 avg=49 max=80
+STAT name=bmp_period unit=ms n=970 min=85 avg=100 max=115
+MEM stack=808 heap=0
+ACK t=97210 cmd=STATUS state=0 ready=1 adc=1820 limit=100 locked=100
+ACK t=97218 cmd=DUMP ok=1 n=7
+ENTRY t=97229 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=97249 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=97269 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=97289 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=97309 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=97332 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=97352 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+DUMP_END t=97372 n=7
+LIVE t=98012 p=104001 temp=230 a=1960 b=945 e=34 k=9 store=7 se=0 slot=98011
+LOAD busy=218381 mk=285 ma=1 mb=0 ore=0 drop=0
+LIVE t=99012 p=104001 temp=230 a=1980 b=955 e=34 k=9 store=7 se=0 slot=99011
+LOAD busy=113363 mk=287 ma=1 mb=0 ore=0 drop=0
+LIVE t=100012 p=104001 temp=230 a=1999 b=965 e=34 k=9 store=7 se=0 slot=100011
+LOAD busy=113227 mk=289 ma=1 mb=0 ore=0 drop=0
+KEY t=100061 n=10 action=START accepted=1 candidate=100027
+LIVE t=101012 p=104001 temp=230 a=2020 b=975 e=34 k=10 store=7 se=0 slot=101011
+LOAD busy=120565 mk=292 ma=1 mb=0 ore=0 drop=0

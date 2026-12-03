@@ -1,0 +1,765 @@
+BOOT SealSlope Lab04 build=sealslope-lab4-1000 journal=0
+FIRST t=440 p=104001 temp=230 adc=1820
+SENSOR t=631 ready=1 status=0
+LIVE t=1011 p=104001 temp=230 a=20 b=6 e=3 k=0 store=0 se=0 slot=1010
+LOAD busy=57212 mk=0 ma=0 mb=0 ore=0 drop=0
+KEY t=1847 n=1 action=START accepted=1 candidate=1817
+LIVE t=2011 p=104001 temp=230 a=40 b=16 e=3 k=1 store=0 se=0 slot=2010
+LOAD busy=71484 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=3011 p=104001 temp=230 a=60 b=26 e=3 k=1 store=0 se=0 slot=3010
+LOAD busy=71436 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=4011 p=103993 temp=230 a=80 b=36 e=3 k=1 store=0 se=0 slot=4010
+LOAD busy=71563 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=5011 p=103933 temp=230 a=100 b=46 e=3 k=1 store=0 se=0 slot=5010
+LOAD busy=71505 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=6011 p=103873 temp=230 a=120 b=56 e=3 k=1 store=0 se=0 slot=6010
+LOAD busy=71575 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=6131 cmd=STATUS state=2 ready=1 adc=4095 limit=200 locked=100
+LIVE t=7011 p=103813 temp=230 a=140 b=66 e=3 k=1 store=0 se=0 slot=7010
+LOAD busy=72708 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=8011 p=103753 temp=230 a=160 b=76 e=3 k=1 store=0 se=0 slot=8010
+LOAD busy=71562 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=9011 p=103694 temp=230 a=180 b=86 e=3 k=1 store=0 se=0 slot=9010
+LOAD busy=71313 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=9139 cmd=STATUS state=2 ready=1 adc=4095 limit=200 locked=100
+LIVE t=10011 p=103634 temp=230 a=200 b=96 e=3 k=1 store=0 se=0 slot=10010
+LOAD busy=72551 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=11011 p=103573 temp=230 a=220 b=106 e=3 k=1 store=0 se=0 slot=11010
+LOAD busy=71600 mk=0 ma=0 mb=0 ore=0 drop=0
+RESULT t=11847 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+STORE t=11867 id=1 ok=1 n=1
+LIVE t=12011 p=103513 temp=230 a=240 b=116 e=3 k=1 store=1 se=0 slot=12010
+LOAD busy=88372 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=13011 p=104001 temp=230 a=260 b=126 e=3 k=1 store=1 se=0 slot=13010
+LOAD busy=71613 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=14011 p=104001 temp=230 a=280 b=136 e=3 k=1 store=1 se=0 slot=14010
+LOAD busy=71597 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=15011 p=104001 temp=230 a=300 b=146 e=3 k=1 store=1 se=0 slot=15010
+LOAD busy=71596 mk=0 ma=0 mb=0 ore=0 drop=0
+KEY t=15847 n=2 action=START accepted=1 candidate=15817
+LIVE t=16011 p=104001 temp=230 a=320 b=156 e=3 k=2 store=1 se=0 slot=16010
+LOAD busy=71680 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=17011 p=104001 temp=230 a=340 b=166 e=3 k=2 store=1 se=0 slot=17010
+LOAD busy=71214 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=18011 p=103981 temp=230 a=360 b=176 e=3 k=2 store=1 se=0 slot=18010
+LOAD busy=71622 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=19011 p=103822 temp=230 a=380 b=186 e=3 k=2 store=1 se=0 slot=19010
+LOAD busy=71659 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=20011 p=103661 temp=230 a=400 b=196 e=3 k=2 store=1 se=0 slot=20010
+LOAD busy=71631 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=21011 p=103501 temp=230 a=420 b=206 e=3 k=2 store=1 se=0 slot=21010
+LOAD busy=71688 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=22011 p=103342 temp=230 a=440 b=216 e=3 k=2 store=1 se=0 slot=22010
+LOAD busy=71667 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=23011 p=103182 temp=230 a=460 b=226 e=3 k=2 store=1 se=0 slot=23010
+LOAD busy=71669 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=24011 p=103021 temp=230 a=480 b=236 e=3 k=2 store=1 se=0 slot=24010
+LOAD busy=71664 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=24072 cmd=STATUS state=2 ready=1 adc=1820 limit=100 locked=100
+LIVE t=25011 p=102861 temp=230 a=500 b=246 e=3 k=2 store=1 se=0 slot=25010
+LOAD busy=72620 mk=0 ma=0 mb=0 ore=0 drop=0
+RESULT t=25847 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+STORE t=25867 id=2 ok=1 n=2
+LIVE t=26011 p=102702 temp=230 a=520 b=256 e=3 k=2 store=2 se=0 slot=26010
+LOAD busy=89090 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=27011 p=104001 temp=230 a=540 b=266 e=3 k=2 store=2 se=0 slot=27010
+LOAD busy=71675 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=28011 p=104001 temp=230 a=560 b=276 e=3 k=2 store=2 se=0 slot=28010
+LOAD busy=71671 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=29011 p=104001 temp=230 a=580 b=286 e=3 k=2 store=2 se=0 slot=29010
+LOAD busy=71675 mk=0 ma=0 mb=0 ore=0 drop=0
+KEY t=29847 n=3 action=START accepted=1 candidate=29817
+LIVE t=30011 p=104001 temp=230 a=600 b=296 e=3 k=3 store=2 se=0 slot=30010
+LOAD busy=71759 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=31011 p=104001 temp=230 a=620 b=306 e=3 k=3 store=2 se=0 slot=31010
+LOAD busy=71680 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=32011 p=103993 temp=230 a=640 b=316 e=3 k=3 store=2 se=0 slot=32010
+LOAD busy=71713 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=33011 p=103933 temp=230 a=660 b=326 e=3 k=3 store=2 se=0 slot=33010
+LOAD busy=71467 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=34011 p=103873 temp=230 a=680 b=336 e=3 k=3 store=2 se=0 slot=34010
+LOAD busy=71594 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=35011 p=103813 temp=240 a=700 b=346 e=3 k=3 store=2 se=0 slot=35010
+LOAD busy=71668 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=36011 p=103753 temp=240 a=720 b=356 e=3 k=3 store=2 se=0 slot=36010
+LOAD busy=71733 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=37011 p=103693 temp=240 a=740 b=366 e=3 k=3 store=2 se=0 slot=37010
+LOAD busy=71692 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=38011 p=103633 temp=240 a=760 b=376 e=3 k=3 store=2 se=0 slot=38010
+LOAD busy=71691 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=39011 p=103573 temp=240 a=780 b=386 e=3 k=3 store=2 se=0 slot=39010
+LOAD busy=71714 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=39047 cmd=STATUS state=2 ready=1 adc=1820 limit=100 locked=100
+RESULT t=39847 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+STORE t=39867 id=3 ok=1 n=3
+LIVE t=40011 p=103513 temp=240 a=800 b=396 e=3 k=3 store=3 se=0 slot=40010
+LOAD busy=89496 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=41011 p=104001 temp=230 a=820 b=406 e=3 k=3 store=3 se=0 slot=41010
+LOAD busy=71684 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=42011 p=104001 temp=230 a=840 b=416 e=3 k=3 store=3 se=0 slot=42010
+LOAD busy=71691 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=43011 p=104001 temp=230 a=860 b=426 e=3 k=3 store=3 se=0 slot=43010
+LOAD busy=71691 mk=0 ma=0 mb=0 ore=0 drop=0
+KEY t=43847 n=4 action=START accepted=1 candidate=43817
+LIVE t=44011 p=104001 temp=230 a=880 b=436 e=3 k=4 store=3 se=0 slot=44010
+LOAD busy=71766 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=45011 p=104001 temp=230 a=900 b=446 e=3 k=4 store=3 se=0 slot=45010
+LOAD busy=71698 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=46011 p=103993 temp=230 a=920 b=456 e=3 k=4 store=3 se=0 slot=46010
+LOAD busy=71747 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=47011 p=103933 temp=230 a=940 b=466 e=3 k=4 store=3 se=0 slot=47010
+LOAD busy=71688 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=48011 p=103873 temp=230 a=960 b=476 e=3 k=4 store=3 se=0 slot=48010
+LOAD busy=71719 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=49011 p=103813 temp=230 a=980 b=486 e=3 k=4 store=3 se=0 slot=49010
+LOAD busy=71708 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=50011 p=103753 temp=230 a=1000 b=496 e=3 k=4 store=3 se=0 slot=50010
+LOAD busy=71694 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=51011 p=103694 temp=230 a=1020 b=506 e=3 k=4 store=3 se=0 slot=51010
+LOAD busy=71738 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=52011 p=103634 temp=230 a=1040 b=516 e=3 k=4 store=3 se=0 slot=52010
+LOAD busy=71725 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=52046 cmd=STATUS state=2 ready=1 adc=1820 limit=100 locked=100
+LIVE t=53011 p=103573 temp=230 a=1060 b=526 e=3 k=4 store=3 se=0 slot=53010
+LOAD busy=72860 mk=0 ma=0 mb=0 ore=0 drop=0
+RESULT t=53847 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+STORE t=53867 id=4 ok=1 n=4
+LIVE t=54011 p=103513 temp=230 a=1080 b=536 e=3 k=4 store=4 se=0 slot=54010
+LOAD busy=88642 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=55011 p=104001 temp=230 a=1100 b=546 e=3 k=4 store=4 se=0 slot=55010
+LOAD busy=71724 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=56011 p=104001 temp=230 a=1120 b=556 e=3 k=4 store=4 se=0 slot=56010
+LOAD busy=71720 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=57011 p=104001 temp=230 a=1140 b=566 e=3 k=4 store=4 se=0 slot=57010
+LOAD busy=71712 mk=0 ma=0 mb=0 ore=0 drop=0
+KEY t=57847 n=5 action=START accepted=1 candidate=57817
+LIVE t=58011 p=104001 temp=230 a=1160 b=576 e=3 k=5 store=4 se=0 slot=58010
+LOAD busy=71776 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=59011 p=104001 temp=230 a=1180 b=586 e=3 k=5 store=4 se=0 slot=59010
+LOAD busy=71703 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=60011 p=104001 temp=230 a=1200 b=596 e=3 k=5 store=4 se=0 slot=60010
+LOAD busy=71779 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=61011 p=104001 temp=230 a=1220 b=606 e=3 k=5 store=4 se=0 slot=61010
+LOAD busy=71740 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=61148 cmd=STATUS state=2 ready=1 adc=1820 limit=100 locked=100
+LIVE t=62010 p=104001 temp=230 a=1240 b=616 e=4 k=5 store=4 se=0 slot=62010
+LOAD busy=72145 mk=0 ma=0 mb=0 ore=0 drop=0
+SENSOR t=62210 ready=0 status=1
+RESULT t=62210 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+STORE t=62216 id=5 ok=1 n=5
+SENSOR t=62931 ready=1 status=0
+LIVE t=63011 p=104001 temp=230 a=1260 b=619 e=10 k=5 store=5 se=0 slot=63010
+LOAD busy=44785 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=64011 p=104001 temp=230 a=1280 b=629 e=10 k=5 store=5 se=0 slot=64010
+LOAD busy=71733 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=65011 p=104001 temp=230 a=1300 b=639 e=10 k=5 store=5 se=0 slot=65010
+LOAD busy=71611 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=66011 p=104001 temp=230 a=1320 b=649 e=10 k=5 store=5 se=0 slot=66010
+LOAD busy=71673 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=67011 p=104001 temp=230 a=1340 b=659 e=10 k=5 store=5 se=0 slot=67010
+LOAD busy=71681 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=68011 p=104001 temp=230 a=1360 b=669 e=10 k=5 store=5 se=0 slot=68010
+LOAD busy=71712 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=69011 p=104001 temp=230 a=1380 b=679 e=10 k=5 store=5 se=0 slot=69010
+LOAD busy=71730 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=70011 p=104001 temp=230 a=1400 b=689 e=10 k=5 store=5 se=0 slot=70010
+LOAD busy=71740 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=71011 p=104001 temp=230 a=1420 b=699 e=10 k=5 store=5 se=0 slot=71010
+LOAD busy=71727 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=72011 p=104001 temp=230 a=1440 b=709 e=10 k=5 store=5 se=0 slot=72010
+LOAD busy=71746 mk=0 ma=0 mb=0 ore=0 drop=0
+KEY t=72647 n=6 action=START accepted=1 candidate=72617
+LIVE t=73011 p=104001 temp=230 a=1460 b=719 e=10 k=6 store=5 se=0 slot=73010
+LOAD busy=71757 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=74011 p=104001 temp=230 a=1480 b=729 e=10 k=6 store=5 se=0 slot=74010
+LOAD busy=71498 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=75011 p=104001 temp=230 a=1500 b=739 e=10 k=6 store=5 se=0 slot=75010
+LOAD busy=71697 mk=0 ma=0 mb=0 ore=0 drop=0
+KEY t=75147 n=7 action=CANCEL accepted=1 candidate=75117
+RESULT t=75147 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+STORE t=75153 id=6 ok=1 n=6
+LIVE t=76011 p=104001 temp=230 a=1520 b=749 e=10 k=7 store=6 se=0 slot=76010
+LOAD busy=74223 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=77011 p=104001 temp=230 a=1540 b=759 e=10 k=7 store=6 se=0 slot=77010
+LOAD busy=71751 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=78011 p=104001 temp=230 a=1560 b=769 e=10 k=7 store=6 se=0 slot=78010
+LOAD busy=71746 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=78140 cmd=STATUS state=0 ready=1 adc=1820 limit=100 locked=100
+ACK t=78148 cmd=DUMP ok=1 n=6
+ENTRY t=78148 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=78168 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=78188 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=78208 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=78228 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=78248 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+DUMP_END t=78268 n=6
+LIVE t=79011 p=104001 temp=230 a=1580 b=779 e=10 k=7 store=6 se=0 slot=79010
+LOAD busy=88070 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=79111 cmd=OVERFLOW ok=0
+ACK t=79112 cmd=UNKNOWN ok=0
+LIVE t=80011 p=104001 temp=230 a=1600 b=789 e=10 k=7 store=6 se=0 slot=80010
+LOAD busy=74226 mk=0 ma=0 mb=0 ore=0 drop=0
+KEY t=80047 n=8 action=START accepted=1 candidate=80017
+LIVE t=81011 p=104001 temp=230 a=1620 b=799 e=10 k=8 store=6 se=0 slot=81010
+LOAD busy=71836 mk=0 ma=0 mb=0 ore=0 drop=0
+KEY t=81247 n=9 action=CANCEL accepted=1 candidate=81217
+RESULT t=81247 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+STORE t=81253 id=7 ok=1 n=7
+LIVE t=82011 p=104001 temp=230 a=1640 b=809 e=10 k=9 store=7 se=0 slot=82010
+LOAD busy=74019 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=83011 p=104001 temp=230 a=1660 b=819 e=10 k=9 store=7 se=0 slot=83010
+LOAD busy=71745 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=84011 p=104001 temp=230 a=1680 b=829 e=10 k=9 store=7 se=0 slot=84010
+LOAD busy=71748 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=85011 p=104001 temp=230 a=1700 b=839 e=10 k=9 store=7 se=0 slot=85010
+LOAD busy=71738 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=85048 cmd=STATUS state=0 ready=1 adc=1820 limit=100 locked=100
+LIVE t=86010 p=104001 temp=230 a=1720 b=849 e=11 k=9 store=7 se=0 slot=86010
+LOAD busy=71629 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=86073 cmd=START ok=1
+SENSOR t=86210 ready=0 status=2
+RESULT t=86210 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+STORE t=86216 id=8 ok=1 n=8
+LIVE t=87021 p=104001 temp=230 a=1741 b=849 e=20 k=9 store=8 se=0 slot=87010
+LOAD busy=25617 mk=0 ma=0 mb=0 ore=0 drop=0
+SENSOR t=87230 ready=1 status=0
+LIVE t=88011 p=104001 temp=230 a=1760 b=859 e=20 k=9 store=8 se=0 slot=88010
+LOAD busy=71510 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=88090 cmd=START ok=1
+LIVE t=89011 p=104001 temp=230 a=1780 b=869 e=20 k=9 store=8 se=0 slot=89010
+LOAD busy=72257 mk=0 ma=0 mb=0 ore=0 drop=0
+SENSOR t=89710 ready=0 status=1
+RESULT t=89710 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+STORE t=89716 id=9 ok=1 n=9
+LIVE t=90011 p=104001 temp=230 a=1800 b=874 e=26 k=9 store=9 se=0 slot=90010
+LOAD busy=45974 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=90132 cmd=STATUS state=0 ready=0 adc=1820 limit=100 locked=100
+LIVE t=91011 p=104001 temp=230 a=1820 b=875 e=34 k=9 store=9 se=0 slot=91010
+LOAD busy=39692 mk=0 ma=0 mb=0 ore=0 drop=0
+SENSOR t=91131 ready=1 status=0
+ACK t=91140 cmd=START ok=1
+LIVE t=92011 p=104001 temp=230 a=1840 b=885 e=34 k=9 store=9 se=0 slot=92010
+LOAD busy=72249 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=93011 p=104001 temp=230 a=1860 b=895 e=34 k=9 store=9 se=0 slot=93010
+LOAD busy=71752 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=93157 cmd=STATUS state=2 ready=1 adc=1820 limit=100 locked=100
+ACK t=93158 cmd=START ok=0
+LIVE t=94011 p=104001 temp=230 a=1880 b=905 e=34 k=9 store=9 se=0 slot=94010
+LOAD busy=73318 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=95011 p=104001 temp=230 a=1900 b=915 e=34 k=9 store=9 se=0 slot=95010
+LOAD busy=71739 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=95032 cmd=START ok=0
+LIVE t=96011 p=104001 temp=230 a=1920 b=925 e=34 k=9 store=9 se=0 slot=96010
+LOAD busy=72274 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=97011 p=104001 temp=230 a=1940 b=935 e=34 k=9 store=9 se=0 slot=97010
+LOAD busy=71733 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=98011 p=104001 temp=230 a=1960 b=945 e=34 k=9 store=9 se=0 slot=98010
+LOAD busy=71738 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=99011 p=104001 temp=230 a=1980 b=955 e=34 k=9 store=9 se=0 slot=99010
+LOAD busy=71742 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=100011 p=104001 temp=230 a=2000 b=965 e=34 k=9 store=9 se=0 slot=100010
+LOAD busy=71763 mk=0 ma=0 mb=0 ore=0 drop=0
+KEY t=100047 n=10 action=CANCEL accepted=1 candidate=100017
+RESULT t=100047 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+STORE t=100053 id=10 ok=1 n=10
+ACK t=100066 cmd=STATUS state=0 ready=1 adc=1820 limit=100 locked=100
+ACK t=100067 cmd=DUMP ok=1 n=10
+ENTRY t=100076 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=100096 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=100116 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=100136 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=100156 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=100176 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=100196 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=100216 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=100236 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=100256 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+DUMP_END t=100276 n=10
+ACK t=100622 cmd=DUMP ok=1 n=10
+ENTRY t=100622 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=100642 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=100662 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=100682 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=100702 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=100722 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=100742 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=100762 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=100782 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=100802 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+DUMP_END t=100822 n=10
+LIVE t=101011 p=104001 temp=230 a=2020 b=975 e=34 k=10 store=10 se=0 slot=101010
+LOAD busy=126298 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=101191 cmd=DUMP ok=1 n=10
+ENTRY t=101191 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=101211 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=101231 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=101251 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=101271 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=101291 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=101311 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=101331 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=101351 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=101371 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+DUMP_END t=101391 n=10
+ACK t=101765 cmd=DUMP ok=1 n=10
+ENTRY t=101765 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=101785 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=101805 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=101825 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=101845 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=101865 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=101885 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=101905 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=101925 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=101945 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+DUMP_END t=101965 n=10
+LIVE t=102011 p=104001 temp=230 a=2040 b=985 e=34 k=10 store=10 se=0 slot=102010
+LOAD busy=114399 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=102332 cmd=DUMP ok=1 n=10
+ENTRY t=102332 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=102352 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=102372 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=102392 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=102412 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=102432 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=102452 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=102472 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=102492 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=102512 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+DUMP_END t=102532 n=10
+ACK t=102907 cmd=DUMP ok=1 n=10
+ENTRY t=102907 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=102927 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=102947 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=102967 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=102987 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=103007 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+LIVE t=103011 p=104001 temp=230 a=2060 b=995 e=34 k=10 store=10 se=0 slot=103010
+LOAD busy=111969 mk=0 ma=0 mb=0 ore=0 drop=0
+ENTRY t=103027 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=103047 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=103067 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+KEY t=103077 n=11 action=START accepted=1 candidate=103047
+ENTRY t=103087 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+DUMP_END t=103107 n=10
+ACK t=103373 cmd=DUMP ok=1 n=10
+ENTRY t=103373 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=103393 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=103413 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=103433 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=103453 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=103473 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=103493 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=103513 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=103533 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=103553 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+DUMP_END t=103573 n=10
+ACK t=103931 cmd=DUMP ok=1 n=10
+ENTRY t=103931 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=103951 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=103971 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=103991 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=104011 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+LIVE t=104012 p=104001 temp=230 a=2080 b=1005 e=34 k=11 store=10 se=0 slot=104010
+LOAD busy=111686 mk=0 ma=0 mb=0 ore=0 drop=0
+ENTRY t=104032 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ACK t=104049 cmd=DUMP ok=0 n=10
+ENTRY t=104052 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=104072 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=104092 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=104112 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+DUMP_END t=104132 n=10
+ACK t=104474 cmd=DUMP ok=1 n=10
+ENTRY t=104474 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=104494 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=104514 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=104534 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=104554 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=104574 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=104594 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=104614 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=104634 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=104654 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+DUMP_END t=104674 n=10
+LIVE t=105011 p=104001 temp=230 a=2100 b=1015 e=34 k=11 store=10 se=0 slot=105010
+LOAD busy=98483 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=105041 cmd=DUMP ok=1 n=10
+ENTRY t=105041 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=105061 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=105081 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=105101 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=105121 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=105141 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=105161 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=105181 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=105201 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=105221 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+DUMP_END t=105241 n=10
+ACK t=105614 cmd=DUMP ok=1 n=10
+ENTRY t=105614 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=105634 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=105654 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=105674 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=105694 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=105714 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=105734 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=105754 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=105774 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=105794 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+DUMP_END t=105814 n=10
+KEY t=105852 n=12 action=CANCEL accepted=1 candidate=105822
+RESULT t=105852 trial=11 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+STORE t=105858 id=11 ok=1 n=11
+LIVE t=106011 p=104001 temp=230 a=2120 b=1025 e=34 k=12 store=11 se=0 slot=106010
+LOAD busy=119573 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=106132 cmd=DUMP ok=1 n=11
+ENTRY t=106132 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=106152 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=106172 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=106192 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=106212 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=106232 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=106252 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=106272 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=106292 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=106312 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+ENTRY t=106332 trial=11 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+DUMP_END t=106352 n=11
+ACK t=106708 cmd=DUMP ok=1 n=11
+ENTRY t=106708 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=106728 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=106748 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=106768 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=106788 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=106808 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=106828 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=106848 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=106868 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=106888 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+ENTRY t=106908 trial=11 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+DUMP_END t=106928 n=11
+LIVE t=107011 p=104001 temp=230 a=2140 b=1035 e=34 k=12 store=11 se=0 slot=107010
+LOAD busy=126389 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=107282 cmd=DUMP ok=1 n=11
+ENTRY t=107282 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=107302 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=107322 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=107342 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=107362 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=107382 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=107402 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=107422 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=107442 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=107462 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+ENTRY t=107482 trial=11 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+DUMP_END t=107502 n=11
+ACK t=107857 cmd=DUMP ok=1 n=11
+ENTRY t=107857 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=107877 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=107897 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=107920 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=107940 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=107960 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=107980 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=108000 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+LIVE t=108011 p=104001 temp=230 a=2160 b=1045 e=34 k=12 store=11 se=0 slot=108010
+LOAD busy=111994 mk=0 ma=0 mb=0 ore=0 drop=0
+ENTRY t=108020 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=108040 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+ENTRY t=108060 trial=11 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+DUMP_END t=108080 n=11
+ACK t=108332 cmd=DUMP ok=1 n=11
+ENTRY t=108332 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=108352 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=108372 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=108392 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=108412 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=108432 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=108452 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=108472 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=108492 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=108512 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+ENTRY t=108532 trial=11 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+DUMP_END t=108552 n=11
+KEY t=108887 n=13 action=START accepted=1 candidate=108857
+ACK t=108897 cmd=DUMP ok=1 n=11
+ENTRY t=108897 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=108920 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=108940 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=108960 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=108980 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=109000 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+LIVE t=109011 p=104001 temp=230 a=2180 b=1055 e=34 k=13 store=11 se=0 slot=109010
+LOAD busy=113711 mk=0 ma=0 mb=0 ore=0 drop=0
+ENTRY t=109020 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=109040 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=109060 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=109080 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+ENTRY t=109100 trial=11 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+DUMP_END t=109120 n=11
+ACK t=109481 cmd=DUMP ok=1 n=11
+ENTRY t=109481 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=109501 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=109521 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=109541 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=109561 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=109581 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=109601 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=109621 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=109641 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=109661 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+ENTRY t=109681 trial=11 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+DUMP_END t=109701 n=11
+LIVE t=110011 p=104001 temp=230 a=2200 b=1065 e=34 k=13 store=11 se=0 slot=110010
+LOAD busy=102197 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=110057 cmd=DUMP ok=1 n=11
+ENTRY t=110057 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=110077 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=110097 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=110120 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=110140 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=110160 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=110180 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=110200 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=110220 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=110240 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+ENTRY t=110260 trial=11 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+DUMP_END t=110280 n=11
+ACK t=110624 cmd=DUMP ok=1 n=11
+ENTRY t=110624 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=110644 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=110664 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=110684 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=110704 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=110724 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=110744 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=110764 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=110784 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=110804 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+ENTRY t=110824 trial=11 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+DUMP_END t=110844 n=11
+LIVE t=111011 p=104001 temp=230 a=2220 b=1075 e=34 k=13 store=11 se=0 slot=111010
+LOAD busy=118828 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=111199 cmd=DUMP ok=1 n=11
+ENTRY t=111199 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=111220 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=111240 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=111260 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=111280 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=111300 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=111320 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=111340 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=111360 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=111380 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+ENTRY t=111400 trial=11 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+DUMP_END t=111420 n=11
+KEY t=111652 n=14 action=CANCEL accepted=1 candidate=111622
+RESULT t=111652 trial=12 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+STORE t=111658 id=12 ok=1 n=12
+ACK t=111774 cmd=DUMP ok=1 n=12
+ENTRY t=111774 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=111794 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=111814 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=111834 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=111854 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=111874 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=111894 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=111914 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=111934 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=111954 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+ENTRY t=111974 trial=11 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+ENTRY t=111994 trial=12 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+LIVE t=112011 p=104001 temp=230 a=2240 b=1085 e=34 k=14 store=12 se=0 slot=112010
+LOAD busy=120187 mk=0 ma=0 mb=0 ore=0 drop=0
+DUMP_END t=112014 n=12
+ACK t=112256 cmd=DUMP ok=1 n=12
+ENTRY t=112256 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=112276 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=112296 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=112316 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=112336 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=112356 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=112376 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=112396 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=112416 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=112436 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+ENTRY t=112456 trial=11 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+ENTRY t=112476 trial=12 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+DUMP_END t=112496 n=12
+ACK t=112740 cmd=DUMP ok=1 n=12
+ENTRY t=112740 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=112760 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=112780 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=112800 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=112820 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=112840 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=112860 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=112880 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=112900 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=112920 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+ENTRY t=112940 trial=11 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+ENTRY t=112960 trial=12 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+DUMP_END t=112980 n=12
+LIVE t=113011 p=104001 temp=230 a=2260 b=1095 e=34 k=14 store=12 se=0 slot=113010
+LOAD busy=127821 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=113232 cmd=DUMP ok=1 n=12
+ENTRY t=113232 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=113252 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=113272 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=113292 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=113312 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=113332 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=113352 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=113372 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=113392 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=113412 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+ENTRY t=113432 trial=11 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+ENTRY t=113452 trial=12 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+DUMP_END t=113472 n=12
+ACK t=113716 cmd=DUMP ok=1 n=12
+ENTRY t=113716 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=113736 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=113756 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=113776 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=113796 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=113816 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=113836 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=113856 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=113876 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=113896 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+ENTRY t=113916 trial=11 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+ENTRY t=113936 trial=12 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+DUMP_END t=113956 n=12
+LIVE t=114011 p=104001 temp=230 a=2280 b=1105 e=34 k=14 store=12 se=0 slot=114010
+LOAD busy=133682 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=114199 cmd=DUMP ok=1 n=12
+ENTRY t=114199 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=114220 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=114240 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=114260 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=114280 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=114300 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=114320 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=114340 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=114360 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=114380 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+ENTRY t=114400 trial=11 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+ENTRY t=114420 trial=12 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+DUMP_END t=114440 n=12
+ACK t=114673 cmd=DUMP ok=1 n=12
+ENTRY t=114673 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+KEY t=114692 n=15 action=START accepted=1 candidate=114662
+ENTRY t=114693 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=114713 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=114733 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=114753 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=114773 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=114793 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=114813 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=114833 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=114853 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+ENTRY t=114873 trial=11 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+ENTRY t=114893 trial=12 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+DUMP_END t=114913 n=12
+LIVE t=115011 p=104001 temp=230 a=2300 b=1115 e=34 k=15 store=12 se=0 slot=115010
+LOAD busy=120329 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=115141 cmd=DUMP ok=1 n=12
+ENTRY t=115141 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=115161 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=115181 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=115201 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=115221 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=115241 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=115261 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=115281 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=115301 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=115321 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+ENTRY t=115341 trial=11 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+ENTRY t=115361 trial=12 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+DUMP_END t=115381 n=12
+ACK t=115624 cmd=DUMP ok=1 n=12
+ENTRY t=115624 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=115644 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=115664 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=115684 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=115704 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=115724 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=115744 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=115764 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=115784 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=115804 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+ENTRY t=115824 trial=11 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+ENTRY t=115844 trial=12 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+DUMP_END t=115864 n=12
+LIVE t=116011 p=104001 temp=230 a=2320 b=1125 e=34 k=15 store=12 se=0 slot=116010
+LOAD busy=125234 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=116108 cmd=DUMP ok=1 n=12
+ENTRY t=116108 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=116128 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=116148 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=116168 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=116188 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=116208 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=116228 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=116248 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=116268 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=116288 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+ENTRY t=116308 trial=11 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+ENTRY t=116328 trial=12 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+DUMP_END t=116348 n=12
+ACK t=116590 cmd=DUMP ok=1 n=12
+ENTRY t=116590 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=116611 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=116631 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=116651 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=116671 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=116691 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ENTRY t=116711 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=116731 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=116751 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=116771 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+ENTRY t=116791 trial=11 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+ENTRY t=116811 trial=12 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+DUMP_END t=116831 n=12
+LIVE t=117011 p=104001 temp=230 a=2340 b=1135 e=34 k=15 store=12 se=0 slot=117010
+LOAD busy=136128 mk=0 ma=0 mb=0 ore=0 drop=0
+ACK t=117074 cmd=DUMP ok=1 n=12
+STAT name=key unit=us n=23415 min=14 avg=20 max=87
+STAT name=adc unit=us n=2342 min=156 avg=166 max=182
+STAT name=bmp unit=us n=3442 min=161 avg=2073 max=11113
+STAT name=trial unit=us n=22 min=9 avg=2697 max=15174
+STAT name=journal unit=us n=48 min=72 avg=287 max=1083
+STAT name=uart unit=us n=559 min=27 avg=1928 max=16539
+STAT name=loop unit=us n=109152 min=75 avg=95 max=17224
+STAT name=key_period unit=ms n=23415 min=5 avg=5 max=5
+STAT name=adc_period unit=ms n=2341 min=50 avg=50 max=50
+STAT name=bmp_period unit=ms n=1169 min=100 avg=100 max=100
+MEM stack=404 heap=0
+ENTRY t=117074 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ACK t=117094 cmd=STATUS state=2 ready=1 adc=1820 limit=100 locked=100
+ACK t=117095 cmd=DUMP ok=0 n=12
+ENTRY t=117094 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+ENTRY t=117114 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature
+ENTRY t=117134 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual
+ENTRY t=117154 trial=5 reference=104001 slope=0 residual=0 valid=21 limit=100 result=INVALID why=sensor
+ENTRY t=117174 trial=6 reference=104001 slope=0 residual=0 valid=5 limit=100 result=CANCELLED why=operator
+ACK t=117182 cmd=DUMP ok=0 n=12
+ENTRY t=117194 trial=7 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=117214 trial=8 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=117234 trial=9 reference=0 slope=0 residual=0 valid=0 limit=100 result=INVALID why=sensor
+ENTRY t=117254 trial=10 reference=104001 slope=0 residual=0 valid=69 limit=100 result=CANCELLED why=operator
+ENTRY t=117274 trial=11 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+ENTRY t=117294 trial=12 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+DUMP_END t=117314 n=12
+KEY t=117457 n=16 action=CANCEL accepted=1 candidate=117427
+RESULT t=117457 trial=13 reference=104001 slope=0 residual=0 valid=8 limit=100 result=CANCELLED why=operator
+STORE t=117463 id=13 ok=1 n=13
+LIVE t=118011 p=104001 temp=230 a=2360 b=1145 e=34 k=16 store=13 se=0 slot=118010
+LOAD busy=110505 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=119011 p=104001 temp=230 a=2380 b=1155 e=34 k=16 store=13 se=0 slot=119010
+LOAD busy=71869 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=120011 p=104001 temp=230 a=2400 b=1165 e=34 k=16 store=13 se=0 slot=120010
+LOAD busy=71848 mk=0 ma=0 mb=0 ore=0 drop=0
+KEY t=120492 n=17 action=START accepted=1 candidate=120462
+LIVE t=121011 p=104001 temp=230 a=2420 b=1175 e=34 k=17 store=13 se=0 slot=121010
+LOAD busy=71923 mk=0 ma=0 mb=0 ore=0 drop=0

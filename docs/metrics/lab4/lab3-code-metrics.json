@@ -1,0 +1,54 @@
+{
+  "by_file": {
+    "firmware/App/inputs.c": {
+      "physical_lines": 48,
+      "nonblank_excluding_comments": 44,
+      "branch_tokens": 6
+    },
+    "firmware/App/pressure_cycle.c": {
+      "physical_lines": 53,
+      "nonblank_excluding_comments": 50,
+      "branch_tokens": 10
+    },
+    "firmware/App/seal_loop.c": {
+      "physical_lines": 362,
+      "nonblank_excluding_comments": 337,
+      "branch_tokens": 63
+    },
+    "firmware/App/trial.c": {
+      "physical_lines": 162,
+      "nonblank_excluding_comments": 150,
+      "branch_tokens": 45
+    },
+    "firmware/App/journal.c": {
+      "physical_lines": 155,
+      "nonblank_excluding_comments": 141,
+      "branch_tokens": 31
+    },
+    "firmware/Devices/bmp180.c": {
+      "physical_lines": 111,
+      "nonblank_excluding_comments": 97,
+      "branch_tokens": 23
+    },
+    "firmware/Platform/board_io.c": {
+      "physical_lines": 166,
+      "nonblank_excluding_comments": 142,
+      "branch_tokens": 13
+    },
+    "firmware/Platform/pressure_bus.c": {
+      "physical_lines": 157,
+      "nonblank_excluding_comments": 138,
+      "branch_tokens": 18
+    },
+    "firmware/Platform/journal_flash.c": {
+      "physical_lines": 45,
+      "nonblank_excluding_comments": 40,
+      "branch_tokens": 5
+    }
+  },
+  "total": {
+    "physical_lines": 1259,
+    "nonblank_excluding_comments": 1139,
+    "branch_tokens": 214
+  }
+}

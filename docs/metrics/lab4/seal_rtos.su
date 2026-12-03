@@ -1,0 +1,11 @@
+RTOS/seal_rtos.c:17:6:seal_kernel_active	0	static
+RTOS/seal_rtos.c:22:10:seal_runtime_us	8	static
+RTOS/seal_rtos.c:31:6:seal_tick_irq	16	static
+RTOS/seal_rtos.c:47:6:vApplicationTickHook	0	static
+RTOS/seal_rtos.c:51:6:seal_rtos_fatal	8	static
+RTOS/seal_rtos.c:61:6:seal_kernel_fault	8	static
+RTOS/seal_rtos.c:67:6:vApplicationStackOverflowHook	8	static
+RTOS/seal_rtos.c:81:6:vApplicationGetIdleTaskMemory	0	static
+RTOS/seal_rtos.c:91:6:seal_trace_switch	0	static
+RTOS/seal_rtos.c:97:6:seal_kernel_start	32	static
+RTOS/seal_rtos.c:107:6:seal_task_report	48	static

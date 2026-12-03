@@ -1,0 +1,112 @@
+BOOT SealSlope Lab04 build=sealslope-lab4-1000 journal=0
+FIRST t=440 p=104001 temp=230 adc=1820
+SENSOR t=631 ready=1 status=0
+LIVE t=1011 p=104001 temp=230 a=20 b=6 e=3 k=0 store=0 se=0 slot=1010
+LOAD busy=57212 mk=0 ma=0 mb=0 ore=0 drop=0
+KEY t=1847 n=1 action=START accepted=1 candidate=1817
+LIVE t=2011 p=104001 temp=230 a=40 b=16 e=3 k=1 store=0 se=0 slot=2010
+LOAD busy=71484 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=3011 p=104001 temp=230 a=60 b=26 e=3 k=1 store=0 se=0 slot=3010
+LOAD busy=71436 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=4011 p=103993 temp=230 a=80 b=36 e=3 k=1 store=0 se=0 slot=4010
+LOAD busy=71563 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=5011 p=103933 temp=230 a=100 b=46 e=3 k=1 store=0 se=0 slot=5010
+LOAD busy=71505 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=6011 p=103873 temp=230 a=120 b=56 e=3 k=1 store=0 se=0 slot=6010
+LOAD busy=71575 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=7011 p=103813 temp=230 a=140 b=66 e=3 k=1 store=0 se=0 slot=7010
+LOAD busy=71552 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=8011 p=103753 temp=230 a=160 b=76 e=3 k=1 store=0 se=0 slot=8010
+LOAD busy=71563 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=9011 p=103694 temp=230 a=180 b=86 e=3 k=1 store=0 se=0 slot=9010
+LOAD busy=71313 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=10011 p=103634 temp=230 a=200 b=96 e=3 k=1 store=0 se=0 slot=10010
+LOAD busy=71566 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=11011 p=103573 temp=230 a=220 b=106 e=3 k=1 store=0 se=0 slot=11010
+LOAD busy=71603 mk=0 ma=0 mb=0 ore=0 drop=0
+RESULT t=11847 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+STORE t=11867 id=1 ok=1 n=1
+LIVE t=12011 p=103513 temp=230 a=240 b=116 e=3 k=1 store=1 se=0 slot=12010
+LOAD busy=88372 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=13011 p=104001 temp=230 a=260 b=126 e=3 k=1 store=1 se=0 slot=13010
+LOAD busy=71613 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=14011 p=104001 temp=230 a=280 b=136 e=3 k=1 store=1 se=0 slot=14010
+LOAD busy=71597 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=15011 p=104001 temp=230 a=300 b=146 e=3 k=1 store=1 se=0 slot=15010
+LOAD busy=71596 mk=0 ma=0 mb=0 ore=0 drop=0
+KEY t=15847 n=2 action=START accepted=1 candidate=15817
+LIVE t=16011 p=104001 temp=230 a=320 b=156 e=3 k=2 store=1 se=0 slot=16010
+LOAD busy=71680 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=17011 p=104001 temp=230 a=340 b=166 e=3 k=2 store=1 se=0 slot=17010
+LOAD busy=71214 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=18011 p=103981 temp=230 a=360 b=176 e=3 k=2 store=1 se=0 slot=18010
+LOAD busy=71622 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=19011 p=103822 temp=230 a=380 b=186 e=3 k=2 store=1 se=0 slot=19010
+LOAD busy=71659 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=20011 p=103661 temp=230 a=400 b=196 e=3 k=2 store=1 se=0 slot=20010
+LOAD busy=71631 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=21011 p=103501 temp=230 a=420 b=206 e=3 k=2 store=1 se=0 slot=21010
+LOAD busy=71688 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=22011 p=103342 temp=230 a=440 b=216 e=3 k=2 store=1 se=0 slot=22010
+LOAD busy=71667 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=23011 p=103182 temp=230 a=460 b=226 e=3 k=2 store=1 se=0 slot=23010
+LOAD busy=71669 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=24011 p=103021 temp=230 a=480 b=236 e=3 k=2 store=1 se=0 slot=24010
+LOAD busy=71664 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=25011 p=102861 temp=230 a=500 b=246 e=3 k=2 store=1 se=0 slot=25010
+LOAD busy=71665 mk=0 ma=0 mb=0 ore=0 drop=0
+RESULT t=25847 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+STORE t=25867 id=2 ok=1 n=2
+LIVE t=26011 p=102702 temp=230 a=520 b=256 e=3 k=2 store=2 se=0 slot=26010
+LOAD busy=89093 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=27011 p=104001 temp=230 a=540 b=266 e=3 k=2 store=2 se=0 slot=27010
+LOAD busy=71675 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=28011 p=104001 temp=230 a=560 b=276 e=3 k=2 store=2 se=0 slot=28010
+LOAD busy=71671 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=29011 p=104001 temp=230 a=580 b=286 e=3 k=2 store=2 se=0 slot=29010
+LOAD busy=71675 mk=0 ma=0 mb=0 ore=0 drop=0
+KEY t=29847 n=3 action=START accepted=1 candidate=29817
+LIVE t=30011 p=104001 temp=230 a=600 b=296 e=3 k=3 store=2 se=0 slot=30010
+LOAD busy=71759 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=31011 p=104001 temp=230 a=620 b=306 e=3 k=3 store=2 se=0 slot=31010
+LOAD busy=71680 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=32011 p=103993 temp=230 a=640 b=316 e=3 k=3 store=2 se=0 slot=32010
+LOAD busy=71713 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=33011 p=103933 temp=230 a=660 b=326 e=3 k=3 store=2 se=0 slot=33010
+LOAD busy=71467 mk=0 ma=0 mb=0 ore=0 drop=0
+STAT name=key unit=us n=6625 min=14 avg=20 max=80
+STAT name=adc unit=us n=663 min=166 avg=166 max=176
+STAT name=bmp unit=us n=987 min=478 avg=2075 max=11111
+STAT name=trial unit=us n=5 min=54 avg=5973 max=15174
+STAT name=journal unit=us n=8 min=82 avg=278 max=878
+STAT name=uart unit=us n=35 min=1103 avg=2080 max=2212
+STAT name=loop unit=us n=31034 min=75 avg=89 max=17224
+STAT name=key_period unit=ms n=6625 min=5 avg=5 max=5
+STAT name=adc_period unit=ms n=662 min=50 avg=50 max=50
+STAT name=bmp_period unit=ms n=330 min=100 avg=100 max=100
+MEM stack=404 heap=0
+ACK t=33140 cmd=STATUS state=2 ready=1 adc=1820 limit=100 locked=100
+ACK t=33142 cmd=DUMP ok=1 n=2
+TASK name=Seal cpu_us=5614979 window_us=33133779 prio=2
+STACK task=Seal free_min_words=72
+TASK name=IDLE cpu_us=24300348 window_us=33133779 prio=0
+STACK task=IDLE free_min_words=76
+TASK name=Input cpu_us=986241 window_us=33133779 prio=4
+STACK task=Input free_min_words=73
+TASK name=Pressure cpu_us=2228172 window_us=33133779 prio=3
+STACK task=Pressure free_min_words=79
+STACK msp_used_bytes=404
+HEAP os_total=0 os_used=0
+TICK n=33142 total_us=1334664 max_us=76 hz=1000
+QSTAT input_drop=0 sample_drop=0 tx_drop=0 input_peak=1 pressure_peak=1
+ENTRY t=33142 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit
+ENTRY t=33175 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit
+DUMP_END t=33195 n=2
+LIVE t=34011 p=103873 temp=230 a=680 b=336 e=3 k=3 store=2 se=0 slot=34010
+LOAD busy=96874 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=35011 p=103813 temp=240 a=700 b=346 e=3 k=3 store=2 se=0 slot=35010
+LOAD busy=71665 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=36011 p=103753 temp=240 a=720 b=356 e=3 k=3 store=2 se=0 slot=36010
+LOAD busy=71733 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=37011 p=103693 temp=240 a=740 b=366 e=3 k=3 store=2 se=0 slot=37010
+LOAD busy=71692 mk=0 ma=0 m
