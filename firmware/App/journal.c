@@ -112,7 +112,13 @@ JournalStep journal_step(SealJournal *journal)
 {
     if (journal->step == JOURNAL_ERASING) {
         uint8_t next_page = journal->page ^ 1u;
+#ifdef SEAL_QP
+        MediaProgress progress = journal->media.erase_step(journal->media.context, next_page);
+        if (progress == MEDIA_BUSY) return JOURNAL_ERASING;
+        if (progress != MEDIA_DONE) {
+#else
         if (!journal->media.erase(journal->media.context, next_page)) {
+#endif
             return journal->step = JOURNAL_FAILED;
         }
         journal->page = next_page;
@@ -126,7 +132,13 @@ JournalStep journal_step(SealJournal *journal)
     uint16_t address = slot * JOURNAL_RECORD_BYTES + word_offset;
     uint64_t word;
     memcpy(&word, (const uint8_t *)&journal->pending + word_offset, sizeof(word));
+#ifdef SEAL_QP
+    MediaProgress progress = journal->media.program_step(journal->media.context, address, word);
+    if (progress == MEDIA_BUSY) return JOURNAL_WRITING;
+    if (progress != MEDIA_DONE) {
+#else
     if (!journal->media.program(journal->media.context, address, word)) {
+#endif
         ++journal->next_slot;
         return journal->step = JOURNAL_FAILED;
     }

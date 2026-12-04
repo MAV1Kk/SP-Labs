@@ -46,6 +46,10 @@ void seal_tick_irq(void)
 
 void vApplicationTickHook(void)
 {
+#ifdef SEAL_QP
+    extern void seal_qp_tick(void);
+    seal_qp_tick();
+#endif
 }
 
 void seal_rtos_fatal(const char *message)
@@ -94,12 +98,17 @@ void seal_trace_switch(unsigned priority)
     GPIOA->BSRR = ((bits & 3u) << 9u) | (((~bits) & 3u) << (16u + 9u));
 }
 
-void seal_kernel_start(void)
+void seal_kernel_prepare(void)
 {
     GPIO_InitTypeDef trace = {.Pin = GPIO_PIN_9 | GPIO_PIN_10, .Mode = GPIO_MODE_OUTPUT_PP};
     HAL_GPIO_Init(GPIOA, &trace);
     last_tick_counter = board_us16();
     kernel_active = true;
+}
+
+void seal_kernel_start(void)
+{
+    seal_kernel_prepare();
     vTaskStartScheduler();
     seal_rtos_fatal("FATAL scheduler returned\r\n");
 }

@@ -37,11 +37,15 @@ static bool line_high(uint16_t pin)
 
 static bool release_clock(void)
 {
-    uint16_t start = stamp_us();
     set_line(SCL, GPIO_PIN_SET);
+#ifdef SEAL_QP
+    if (!line_high(SCL)) return false;
+#else
+    uint16_t start = stamp_us();
     while (!line_high(SCL)) {
         if (elapsed_us(start) >= STRETCH_LIMIT_US) return false;
     }
+#endif
     delay_half_period();
     return true;
 }

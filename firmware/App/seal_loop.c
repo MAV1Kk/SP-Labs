@@ -15,6 +15,9 @@
 #include "queue.h"
 #include "task.h"
 #include "seal_rtos.h"
+#ifdef SEAL_QP
+#include "seal_qp.h"
+#endif
 #endif
 
 #ifndef BUILD_ID
@@ -33,9 +36,11 @@ typedef enum { T_KEY, T_ADC, T_BMP, T_TRIAL, T_JOURNAL, T_UART, T_LOOP, T_COUNT 
 typedef struct {
     SealTrial trial;
     SealJournal journal;
+#ifndef SEAL_QP
     PressureCycle pressure;
     KeyFilter key;
     LimitFilter dial;
+#endif
     Timing timing[T_COUNT];
     Timing key_period, adc_period, bmp_period;
     uint32_t busy_window;
@@ -57,7 +62,7 @@ typedef struct {
 
 static SealLoop loop;
 
-#ifdef SEAL_RTOS
+#if defined(SEAL_RTOS) && !defined(SEAL_QP)
 typedef enum { INPUT_DIAL, INPUT_KEY } InputKind;
 typedef struct {
     uint32_t time;
@@ -169,6 +174,7 @@ static void service_time(Task task, uint16_t start)
 #endif
 }
 
+#ifndef SEAL_QP
 static bool release(uint32_t now, uint32_t *next, uint32_t period, uint32_t *missed)
 {
     if (!time_reached(now, *next)) return false;
@@ -177,6 +183,8 @@ static bool release(uint32_t now, uint32_t *next, uint32_t period, uint32_t *mis
     *missed += overdue;
     return true;
 }
+
+#endif
 
 static void add_period(Timing *stat, uint32_t *previous, uint32_t now)
 {
@@ -213,6 +221,7 @@ static void on_key(uint32_t now, uint32_t candidate)
              (unsigned)accepted, (unsigned long)candidate);
 }
 
+#ifndef SEAL_QP
 static void process_key(uint32_t now)
 {
     if (!release(now, &loop.next_key, 5u, &loop.missed_key)) return;
@@ -251,6 +260,8 @@ static void process_adc(uint32_t now)
     service_time(T_ADC, start);
 }
 
+#endif
+
 static void on_pressure(const PressureEvent *event)
 {
     bool previous_state = loop.trial.sensor_ready;
@@ -273,6 +284,7 @@ static void on_pressure(const PressureEvent *event)
     }
 }
 
+#ifndef SEAL_QP
 static void process_pressure(void)
 {
     uint16_t start = board_us16();
@@ -295,6 +307,8 @@ static void process_pressure(void)
     if (completed || previous_phase != loop.pressure.phase) service_time(T_BMP, start);
 }
 
+#endif
+
 static void process_trial(uint32_t now)
 {
     uint16_t start = board_us16();
@@ -308,6 +322,10 @@ static void process_trial(uint32_t now)
         board_led(desired);
     }
     if (loop.trial.result_pending && journal_begin(&loop.journal, &loop.trial.result)) {
+#ifdef SEAL_QP_MUTEX
+        extern void seal_qp_diag_flash_lock(bool take);
+        seal_qp_diag_flash_lock(true);
+#endif
         uint16_t output_start = board_us16();
         emit_result("RESULT", &loop.trial.result, loop.trial.result_ms);
         service_time(T_UART, output_start);
@@ -324,6 +342,10 @@ static void process_storage(uint32_t now)
     board_store_probe(false);
     service_time(T_JOURNAL, start);
     if (step == JOURNAL_DONE || step == JOURNAL_FAILED) {
+#ifdef SEAL_QP_MUTEX
+        extern void seal_qp_diag_flash_lock(bool take);
+        seal_qp_diag_flash_lock(false);
+#endif
         if (step == JOURNAL_DONE) ++loop.commits;
         else ++loop.flash_errors;
         log_line("STORE t=%lu id=%lu ok=%u n=%u\r\n", (unsigned long)now,
@@ -383,9 +405,13 @@ static void process_command(uint32_t now)
 #ifdef SEAL_RTOS
     } else if (strcmp(cmd, "TASKS") == 0 || strcmp(cmd, "STACK") == 0 || strcmp(cmd, "QSTAT") == 0) {
         if (cmd[0] != 'Q') seal_task_report(log_line, cmd[1] == 'T');
+#ifdef SEAL_QP
+        seal_qp_qstats(log_line);
+#else
         log_line("QSTAT input_drop=%lu sample_drop=%lu tx_drop=%lu input_peak=%u pressure_peak=%u\r\n",
                  (unsigned long)input_dropped, (unsigned long)sample_dropped,
                  (unsigned long)board_console_tx_dropped(), (unsigned)input_peak, (unsigned)pressure_peak);
+#endif
 #endif
     } else if (cmd[0] != '\0') {
         log_line("ACK t=%lu cmd=UNKNOWN ok=0\r\n", (unsigned long)now);
@@ -476,7 +502,7 @@ static void process_live(uint32_t now)
     service_time(T_UART, start);
 }
 
-#ifdef SEAL_RTOS
+#if defined(SEAL_RTOS) && !defined(SEAL_QP)
 static void input_task(void *context)
 {
     (void)context;
@@ -543,6 +569,69 @@ static void start_product_tasks(void)
 }
 #endif
 
+#ifdef SEAL_QP
+void seal_controller_init(void)
+{
+    board_probe_prepare();
+    (void)board_adc_prepare_async();
+    journal_load(&loop.journal, board_journal_flash());
+    loop.trial.next_id = loop.journal.last_id;
+    loop.next_live = board_ms() + 1000u;
+    log_line("BOOT SealSlope Lab05 build=%s journal=%u\r\n", BUILD_ID, (unsigned)loop.journal.recent_count);
+}
+
+void seal_controller_key(uint32_t candidate)
+{
+    on_key(board_ms(), candidate);
+}
+
+void seal_controller_dial(bool valid, uint16_t raw, uint16_t limit)
+{
+    loop.adc_valid = valid;
+    if (valid) {
+        loop.raw_adc = raw;
+        loop.limit = limit;
+        ++loop.adc_count;
+    }
+}
+
+void seal_controller_sample(const PressureEvent *event)
+{
+    on_pressure(event);
+}
+
+void seal_controller_console(void)
+{
+    process_uart(board_ms());
+}
+
+SealState seal_controller_step(void)
+{
+    uint16_t start = board_us16();
+    uint32_t now = board_ms();
+    process_trial(now);
+    process_storage(now);
+    process_uart(now);
+    process_live(now);
+    service_time(T_LOOP, start);
+    return loop.trial.state;
+}
+
+void seal_controller_timing(DeviceTiming device, uint16_t start, uint32_t tick, uint32_t missed, bool released)
+{
+    static const Task kind[] = {T_KEY, T_ADC, T_BMP};
+    Timing *const periods[] = {&loop.key_period, &loop.adc_period, &loop.bmp_period};
+    uint32_t *const previous[] = {&loop.previous_key, &loop.previous_adc, &loop.previous_bmp};
+    uint32_t *const skips[] = {&loop.missed_key, &loop.missed_adc, &loop.missed_bmp};
+    if (released) {
+        taskENTER_CRITICAL();
+        add_period(periods[device], previous[device], tick);
+        *skips[device] += missed;
+        taskEXIT_CRITICAL();
+    }
+    service_time(kind[device], start);
+}
+#else
 void seal_loop_run(void)
 {
     board_probe_prepare();
@@ -575,3 +664,5 @@ void seal_loop_run(void)
     }
 #endif
 }
+
+#endif

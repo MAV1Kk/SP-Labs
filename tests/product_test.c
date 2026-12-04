@@ -88,6 +88,7 @@ typedef struct {
     unsigned erase_count;
     bool fail_program;
     bool fail_erase;
+    bool awaiting_media;
 } FakeFlash;
 
 static void read_flash(void *context, uint16_t offset, void *data, uint16_t length)
@@ -125,13 +126,44 @@ static SealResult result_for(uint32_t id)
         .residual_pa = 4, .samples = 80, .limit_pa_s = 100, .verdict = SEAL_PASS};
 }
 
+#ifdef SEAL_QP
+static MediaProgress program_step(void *context, uint16_t offset, uint64_t bits)
+{
+    FakeFlash *flash = context;
+    flash->awaiting_media = !flash->awaiting_media;
+    if (flash->awaiting_media) return MEDIA_BUSY;
+    return program_flash(context, offset, bits) ? MEDIA_DONE : MEDIA_FAILED;
+}
+
+static MediaProgress erase_step(void *context, uint8_t page)
+{
+    FakeFlash *flash = context;
+    flash->awaiting_media = !flash->awaiting_media;
+    if (flash->awaiting_media) return MEDIA_BUSY;
+    return erase_flash(context, page) ? MEDIA_DONE : MEDIA_FAILED;
+}
+#endif
+
+static JournalStep flash_operation(SealJournal *journal)
+{
+#ifdef SEAL_QP
+    JournalStep before = journal->step;
+    uint8_t word = journal->word;
+    uint8_t slot = journal->next_slot;
+    uint8_t page = journal->page;
+    assert(journal_step(journal) == before);
+    assert(journal->word == word && journal->next_slot == slot && journal->page == page);
+#endif
+    return journal_step(journal);
+}
+
 static void complete(SealJournal *journal, uint32_t id)
 {
     SealResult value = result_for(id);
     assert(journal_begin(journal, &value));
     JournalStep step;
     do {
-        step = journal_step(journal);
+        step = flash_operation(journal);
     } while (step == JOURNAL_WRITING || step == JOURNAL_ERASING);
     assert(step == JOURNAL_DONE);
 }
@@ -140,14 +172,18 @@ static void test_journal(void)
 {
     FakeFlash flash = {0};
     memset(flash.bytes, 0xff, sizeof(flash.bytes));
-    JournalMedia io = {&flash, read_flash, program_flash, erase_flash};
+    JournalMedia io = {.context = &flash, .read = read_flash, .program = program_flash, .erase = erase_flash};
+#ifdef SEAL_QP
+    io.program_step = program_step;
+    io.erase_step = erase_step;
+#endif
     SealJournal journal;
     journal_load(&journal, io);
     assert(journal.recent_count == 0);
     for (uint32_t id = 1; id <= 64; ++id) complete(&journal, id);
     SealResult next = result_for(65);
     flash.fail_erase = true;
-    assert(journal_begin(&journal, &next) && journal_step(&journal) == JOURNAL_FAILED);
+    assert(journal_begin(&journal, &next) && flash_operation(&journal) == JOURNAL_FAILED);
     flash.fail_erase = false;
     journal_load(&journal, io);
     assert(journal.recent_count == 32 && journal.last_id == 64);
@@ -160,7 +196,7 @@ static void test_journal(void)
         assert(journal.last_id == 137 && journal.recent_count == 32);
         next = result_for(138);
         assert(journal_begin(&journal, &next));
-        for (unsigned word = 0; word < cutoff; ++word) assert(journal_step(&journal) == JOURNAL_WRITING);
+        for (unsigned word = 0; word < cutoff; ++word) assert(flash_operation(&journal) == JOURNAL_WRITING);
         journal_load(&journal, io);
         assert(journal.last_id == 137 && journal.recent_count == 32);
         for (uint8_t i = 0; i < JOURNAL_KEEP; ++i) {
@@ -181,7 +217,10 @@ static void test_journal(void)
     assert(journal.last_id == 137);
     flash.fail_program = true;
     next = result_for(139);
-    assert(journal_begin(&journal, &next) && journal_step(&journal) == JOURNAL_FAILED);
+    assert(journal_begin(&journal, &next) && flash_operation(&journal) == JOURNAL_FAILED);
+#ifdef SEAL_QP
+    puts("PASS media busy leaves word, next slot and page unchanged");
+#endif
     puts("PASS 137 results, two page rotations, last 32 in order, four interruption points, CRC rejection, erase and write errors");
 }
 

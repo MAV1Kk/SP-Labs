@@ -23,6 +23,11 @@ uint32_t board_heap_bytes(void);
 void board_paint_stack(void);
 bool board_adc_prepare(void);
 bool board_adc_read(uint16_t *value);
+#ifdef SEAL_QP
+bool board_adc_prepare_async(void);
+bool board_adc_begin_async(void);
+bool board_adc_collect_async(uint16_t *value);
+#endif
 bool board_console_receive(uint8_t *byte);
 #ifdef SEAL_RTOS
 uint32_t board_console_tx_dropped(void);

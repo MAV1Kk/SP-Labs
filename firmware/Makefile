@@ -35,6 +35,9 @@ TICK_HZ ?= 1000
 HEAP_TEST ?= 0
 STACK_CHECK ?= 2
 EXPERIMENT ?= 0
+QP_PROBE ?= 0
+QP_DIAG ?= 0
+QP_MUTEX ?= 0
 
 ######################################
 # source
@@ -86,6 +89,23 @@ ifneq ($(HEAP_TEST),0)
 C_SOURCES += $(RTOS)/portable/MemMang/heap_4.c
 endif
 OPT = -Os
+endif
+
+ifeq ($(SCHEDULER),qp)
+OPT += -flto
+QP_LINK = -flto -Wl,-u,vTaskSwitchContext,-u,pxCurrentTCB,-u,vPortSVCHandler_C
+QPC = Middlewares/qpc
+QF = $(QPC)/src/qf
+C_SOURCES += QP/seal_qp.c $(QPC)/ports/freertos/qf_port.c $(QF)/qep_hsm.c $(QF)/qf_act.c \
+             $(QF)/qf_dyn.c $(QF)/qf_mem.c $(QF)/qf_ps.c $(QF)/qf_qact.c $(QF)/qf_qeq.c $(QF)/qf_time.c
+ifneq ($(QP_PROBE),1)
+ifeq ($(QP_DIAG),0)
+C_SOURCES += QP/seal_actors.c
+else
+C_SOURCES += QP/qp_diagnostic.c
+QP_LINK += -Wl,-u,_sbrk
+endif
+endif
 endif
 
 # ASM sources
@@ -162,6 +182,17 @@ C_DEFS += -DSEAL_RTOS -DSEAL_TICK_HZ=$(TICK_HZ) -DSEAL_HEAP_TEST=$(HEAP_TEST) -D
 endif
 
 
+ifeq ($(SCHEDULER),qp)
+C_INCLUDES += -IQP -I$(QPC)/include -I$(QPC)/ports/freertos
+C_DEFS += -DSEAL_QP -DSEAL_QP_DIAG=$(QP_DIAG)
+ifeq ($(QP_MUTEX),1)
+C_DEFS += -DSEAL_QP_MUTEX
+endif
+ifeq ($(QP_PROBE),1)
+C_DEFS += -DSEAL_QP_PROBE
+endif
+endif
+
 # compile gcc flags
 ASFLAGS = $(MCU) $(AS_DEFS) $(AS_INCLUDES) $(OPT) -Wall -fdata-sections -ffunction-sections
 
@@ -185,7 +216,7 @@ LDSCRIPT = STM32C031C6Tx_FLASH.ld
 # libraries
 LIBS = -lc -lm -lnosys 
 LIBDIR = 
-LDFLAGS = $(MCU) -specs=nano.specs -T$(LDSCRIPT) $(LIBDIR) $(LIBS) -Wl,-Map=$(BUILD_DIR)/$(TARGET).map,--cref -Wl,--gc-sections -Wl,--print-memory-usage
+LDFLAGS = $(MCU) $(QP_LINK) -specs=nano.specs -T$(LDSCRIPT) $(LIBDIR) $(LIBS) -Wl,-Map=$(BUILD_DIR)/$(TARGET).map,--cref -Wl,--gc-sections -Wl,--print-memory-usage
 
 # default action: build all
 all: $(BUILD_DIR)/$(TARGET).elf $(BUILD_DIR)/$(TARGET).hex $(BUILD_DIR)/$(TARGET).bin
@@ -201,14 +232,20 @@ vpath %.c $(sort $(dir $(C_SOURCES)))
 OBJECTS += $(addprefix $(BUILD_DIR)/,$(notdir $(ASM_SOURCES:.s=.o)))
 vpath %.s $(sort $(dir $(ASM_SOURCES)))
 
-APPLICATION_OBJECTS = $(addprefix $(BUILD_DIR)/,main.o inputs.o pressure_cycle.o seal_loop.o trial.o journal.o bmp180.o board_io.o pressure_bus.o journal_flash.o seal_rtos.o rtos_experiment.o)
+APPLICATION_OBJECTS = $(addprefix $(BUILD_DIR)/,main.o inputs.o pressure_cycle.o seal_loop.o trial.o journal.o bmp180.o board_io.o pressure_bus.o journal_flash.o seal_rtos.o rtos_experiment.o seal_qp.o seal_actors.o qp_diagnostic.o)
 $(APPLICATION_OBJECTS): CFLAGS += -Wextra -fstack-usage
 ifneq ($(SCHEDULER),bare)
 $(BUILD_DIR)/port.o: CFLAGS += -DSysTick_Handler=xPortSysTickHandler
 endif
 
+ifeq ($(SCHEDULER),qp)
+$(addprefix $(BUILD_DIR)/,port.o portasm.o stm32c0xx_it.o): CFLAGS += -fno-lto
+else
+LISTING = -Wa,-a,-ad,-alms=$(BUILD_DIR)/$(notdir $(<:.c=.lst))
+endif
+
 $(BUILD_DIR)/%.o: %.c Makefile | $(BUILD_DIR) 
-	$(CC) -c $(CFLAGS) -Wa,-a,-ad,-alms=$(BUILD_DIR)/$(notdir $(<:.c=.lst)) $< -o $@
+	$(CC) -c $(CFLAGS) $(LISTING) $< -o $@
 
 $(BUILD_DIR)/%.o: %.s Makefile | $(BUILD_DIR)
 	$(AS) -c $(CFLAGS) $< -o $@

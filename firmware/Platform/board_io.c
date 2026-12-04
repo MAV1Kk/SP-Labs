@@ -2,6 +2,9 @@
 
 #include "main.h"
 #include "pressure_bus.h"
+#ifdef SEAL_QP
+#include "seal_qp.h"
+#endif
 
 #define ANALOG_MARKER GPIO_PIN_6
 extern ADC_HandleTypeDef hadc1;
@@ -51,6 +54,34 @@ bool board_adc_read(uint16_t *value)
     HAL_GPIO_WritePin(GPIOA, ANALOG_MARKER, GPIO_PIN_RESET);
     return status == HAL_OK;
 }
+
+#ifdef SEAL_QP
+bool board_adc_prepare_async(void)
+{
+    if (!board_adc_prepare() || HAL_ADC_Start(&hadc1) != HAL_OK) return false;
+    if (HAL_ADC_PollForConversion(&hadc1, 2u) != HAL_OK) return false;
+    (void)HAL_ADC_GetValue(&hadc1);
+    return true;
+}
+
+bool board_adc_begin_async(void)
+{
+    if (ADC1->CR & (ADC_CR_ADSTART | ADC_CR_ADSTP)) return false;
+    HAL_GPIO_WritePin(GPIOA, ANALOG_MARKER, GPIO_PIN_SET);
+    ADC1->ISR = ADC_ISR_EOC | ADC_ISR_EOS | ADC_ISR_OVR;
+    SET_BIT(ADC1->CR, ADC_CR_ADSTART);
+    return true;
+}
+
+bool board_adc_collect_async(uint16_t *value)
+{
+    bool ready = (ADC1->ISR & ADC_ISR_EOC) != 0u;
+    if (ready) *value = (uint16_t)HAL_ADC_GetValue(&hadc1);
+    else if (ADC1->CR & ADC_CR_ADSTART) SET_BIT(ADC1->CR, ADC_CR_ADSTP);
+    HAL_GPIO_WritePin(GPIOA, ANALOG_MARKER, GPIO_PIN_RESET);
+    return ready;
+}
+#endif
 
 #ifdef SEAL_RTOS
 #define TX_SIZE 2048u
@@ -153,6 +184,9 @@ void board_console_irq(void)
         seal_experiment_uart_irq();
     }
 #endif
+#ifdef SEAL_QP
+    bool line_ready = false;
+#endif
     while (__HAL_UART_GET_FLAG(&huart2, UART_FLAG_RXNE)) {
         uint8_t next = (rx_write + 1u) % RX_SIZE;
         uint8_t byte = (uint8_t)huart2.Instance->RDR;
@@ -161,8 +195,14 @@ void board_console_irq(void)
             console_bytes[rx_write] = byte;
             __DMB();
             rx_write = next;
+#ifdef SEAL_QP
+            line_ready |= byte == '\n' || byte == '\r';
+#endif
         }
     }
+#ifdef SEAL_QP
+    if (line_ready) seal_qp_uart_irq();
+#endif
 #ifdef SEAL_RTOS
     if ((huart2.Instance->CR1 & USART_CR1_TXEIE_TXFNFIE) &&
         (huart2.Instance->ISR & USART_ISR_TXE_TXFNF)) {
@@ -179,7 +219,7 @@ void board_console_irq(void)
 uint32_t board_console_overruns(void) { return rx_overruns; }
 uint32_t board_console_dropped(void) { return rx_dropped; }
 
-extern uint32_t _estack;
+extern uint8_t _estack;
 extern uint32_t _Min_Stack_Size;
 #define STACK_SENTINEL 0x57ac71a5u
 
@@ -198,7 +238,7 @@ void board_paint_stack(void)
 uint32_t board_stack_peak(void)
 {
     uint32_t *ptr = stack_base();
-    while (ptr < &_estack && *ptr == STACK_SENTINEL) ++ptr;
+    while (ptr < (uint32_t *)(void *)&_estack && *ptr == STACK_SENTINEL) ++ptr;
     return (uint32_t)((uintptr_t)&_estack - (uintptr_t)ptr);
 }
 
