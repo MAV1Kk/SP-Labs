@@ -1,4 +1,4 @@
 [wokwi]
 version = 1
-firmware = 'firmware/build-rtos-1000-0-2-0/wokwi-blank.hex'
-elf = 'firmware/build-rtos-1000-0-2-0/firmware.elf'
+firmware = 'firmware/build-qp-1000-0-0-2/wokwi-blank.hex'
+elf = 'firmware/build-qp-1000-0-0-2/firmware.elf'
