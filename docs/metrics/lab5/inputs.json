@@ -1,0 +1,18 @@
+{
+  "s1": {
+    "diagram.json": "34f7d06f8447a291369e78f6683912c44e639642cbd986509448cbc96b3f3588"
+  },
+  "s2-rehearsal": {
+    "diagram.json": "25824ea21e289545a6f9f6ec7152592c7cfee5d26a0120be21b72396d3fee1a6"
+  },
+  "s3": {
+    "diagram.json": "9cdba33b132a6cf97f51061a4ae2074defae217825857528e69e6337e81c9154",
+    "pressure-sequence.chip.wasm": "dcbfb891f7db0167f1ad0bc0fa929f5056a159c7980529ccdf13007b2c7f3897",
+    "pressure-sequence.chip.json": "5bc0bccda755fbc173f3c08f7f9b94b6a27e1a795425faef75800cfc770b8297"
+  },
+  "ramp": {
+    "diagram.json": "1258fcf28654075e55951ccad0d783b663cb784c7c75a15105ba244a455075b5",
+    "pressure-sequence.chip.wasm": "dcbfb891f7db0167f1ad0bc0fa929f5056a159c7980529ccdf13007b2c7f3897",
+    "pressure-sequence.chip.json": "5bc0bccda755fbc173f3c08f7f9b94b6a27e1a795425faef75800cfc770b8297"
+  }
+}

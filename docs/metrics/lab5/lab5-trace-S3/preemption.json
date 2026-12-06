@@ -1,0 +1,9 @@
+{
+  "interrupted": 1,
+  "preempted_by": 2,
+  "ms": 100013.46115,
+  "resumed_ms": 100014.637625,
+  "observed_interval_us": 1176.475,
+  "preemption_patterns": 441,
+  "full_span_ms": 137458.1025
+}

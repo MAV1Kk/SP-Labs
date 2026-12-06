@@ -1,0 +1,168 @@
+{
+  "valid": true,
+  "checks": {
+    "one_boot_and_complete_contiguous_mcu_interval": true,
+    "expected_nominal_trials": true,
+    "all_nominal_results_pass": true,
+    "all_results_committed_and_last_32_exported": true,
+    "journal_readback": true,
+    "no_sensor_flash_or_uart_errors": true,
+    "stats_and_watermark_available": true,
+    "analyzer_capture_available": true
+  },
+  "collector": {
+    "valid": true,
+    "elf_sha256": "ae74995681850ed87c8cb58808e7d3d07d390e62e12de26c506e872427adab60",
+    "mode": "rehearsal",
+    "required_ms": 192000,
+    "first_ms": 1010,
+    "last_ms": 197010,
+    "elapsed_mcu_ms": 196000,
+    "boot_count": 1,
+    "gaps": [],
+    "live_count": 197,
+    "results": 2,
+    "stored": 2,
+    "dump_end": "DUMP_END t=193106 n=2",
+    "page_export": true,
+    "at_utc": "2026-12-04T14:32:18.348491+00:00",
+    "native_vcd_bytes": 131831,
+    "native_vcd_sha256": "76838328ee2d06a1e3756a11496c385c940e1061db1b2a7eee96c0bc8c0e0de2",
+    "code_status": 0
+  },
+  "nominal_trials": 2,
+  "result_hold_samples": {
+    "n": 2,
+    "min": 80,
+    "avg": 80,
+    "median": 80.0,
+    "p99": 80,
+    "max": 80
+  },
+  "adc_success_in_window": 3840,
+  "bmp_success_in_window": 1920,
+  "mcu_last_sample": {
+    "t": 193010,
+    "p": 103999,
+    "temp": 230,
+    "a": 3860,
+    "b": 1929,
+    "e": 0,
+    "k": 0,
+    "store": 2,
+    "se": 0,
+    "slot": 193010
+  },
+  "load_at_last_slot": {
+    "busy": 66185,
+    "mk": 0,
+    "ma": 0,
+    "mb": 0,
+    "ore": 0,
+    "drop": 0
+  },
+  "busy_us_in_window": {
+    "n": 193,
+    "min": 65831,
+    "avg": 66283.761658,
+    "median": 66154,
+    "p99": 78818,
+    "max": 79344
+  },
+  "memory": [
+    {
+      "stack": 532,
+      "heap": 0
+    }
+  ],
+  "stats": [
+    {
+      "name": "key",
+      "unit": "us",
+      "n": 38605,
+      "min": 31,
+      "avg": 38,
+      "max": 50
+    },
+    {
+      "name": "adc",
+      "unit": "us",
+      "n": 3861,
+      "min": 39,
+      "avg": 47,
+      "max": 58
+    },
+    {
+      "name": "bmp",
+      "unit": "us",
+      "n": 5790,
+      "min": 935,
+      "avg": 1797,
+      "max": 9956
+    },
+    {
+      "name": "trial",
+      "unit": "us",
+      "n": 4,
+      "min": 58,
+      "avg": 5441,
+      "max": 11245
+    },
+    {
+      "name": "journal",
+      "unit": "us",
+      "n": 16,
+      "min": 22,
+      "avg": 130,
+      "max": 876
+    },
+    {
+      "name": "uart",
+      "unit": "us",
+      "n": 200,
+      "min": 66,
+      "avg": 3525,
+      "max": 3730
+    },
+    {
+      "name": "loop",
+      "unit": "us",
+      "n": 186811,
+      "min": 26,
+      "avg": 32,
+      "max": 13127
+    },
+    {
+      "name": "key_period",
+      "unit": "ms",
+      "n": 38605,
+      "min": 5,
+      "avg": 5,
+      "max": 5
+    },
+    {
+      "name": "adc_period",
+      "unit": "ms",
+      "n": 3860,
+      "min": 50,
+      "avg": 50,
+      "max": 50
+    },
+    {
+      "name": "bmp_period",
+      "unit": "ms",
+      "n": 1929,
+      "min": 99,
+      "avg": 99,
+      "max": 100
+    }
+  ],
+  "crc_valid": [
+    1,
+    2
+  ],
+  "exported_ids": [
+    1,
+    2
+  ]
+}

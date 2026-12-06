@@ -1,0 +1,81 @@
+{
+  "samples": 982,
+  "trials": [
+    {
+      "trial": 1,
+      "start_ms": 1848.0865,
+      "reference_mean": 104000.8,
+      "n": 80,
+      "rate_pa_s": -59.94977532354787,
+      "rms_pa": 0.49830853494970867,
+      "temperature_range_dC": 0,
+      "first_result_byte_ms": 11865.06125,
+      "end_to_report_ms": 16.974750000001222,
+      "firmware_result": "RESULT t=11843 trial=1 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=PASS why=limit"
+    },
+    {
+      "trial": 2,
+      "start_ms": 15847.79465,
+      "reference_mean": 104000.7,
+      "n": 80,
+      "rate_pa_s": -159.9506423466062,
+      "rms_pa": 0.7197160648023955,
+      "temperature_range_dC": 0,
+      "first_result_byte_ms": 25865.07375,
+      "end_to_report_ms": 17.279099999999744,
+      "firmware_result": "RESULT t=25843 trial=2 reference=104001 slope=-160 residual=0 valid=80 limit=100 result=FAIL why=limit"
+    },
+    {
+      "trial": 3,
+      "start_ms": 29847.50425,
+      "reference_mean": 104000.8,
+      "n": 80,
+      "rate_pa_s": -59.93852083248859,
+      "rms_pa": 0.4289187067376056,
+      "temperature_range_dC": 10,
+      "first_result_byte_ms": 39864.48075,
+      "end_to_report_ms": 16.97650000000067,
+      "firmware_result": "RESULT t=39843 trial=3 reference=104001 slope=-60 residual=0 valid=80 limit=100 result=INVALID why=temperature"
+    },
+    {
+      "trial": 4,
+      "start_ms": 43842.21175,
+      "reference_mean": 104000.8,
+      "n": 80,
+      "rate_pa_s": -60.58301992751807,
+      "rms_pa": 114.03607988372302,
+      "temperature_range_dC": 0,
+      "first_result_byte_ms": 53859.370225,
+      "end_to_report_ms": 17.158474999996542,
+      "firmware_result": "RESULT t=53838 trial=4 reference=104001 slope=-61 residual=114 valid=80 limit=100 result=INVALID why=residual"
+    }
+  ],
+  "wrong_id_read_ms": [
+    90014.2835,
+    90114.3435,
+    90214.3415,
+    90314.3425,
+    90414.3405,
+    90514.3345,
+    90614.3355,
+    90714.3335,
+    90814.3315
+  ],
+  "nack_ms": [
+    116.695875,
+    215.691825,
+    315.690975,
+    62014.341825,
+    62114.402975,
+    62214.4009,
+    62314.399825,
+    62414.395975,
+    62514.3939,
+    62614.391825,
+    89513.8309,
+    89613.830575,
+    89713.825975,
+    89813.8259,
+    89913.825575
+  ]
+}

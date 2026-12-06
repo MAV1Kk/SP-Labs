@@ -1,0 +1,69 @@
+{
+  "by_file": {
+    "firmware/App/inputs.c": {
+      "physical_lines": 48,
+      "nonblank_excluding_comments": 44,
+      "branch_tokens": 6
+    },
+    "firmware/App/pressure_cycle.c": {
+      "physical_lines": 53,
+      "nonblank_excluding_comments": 50,
+      "branch_tokens": 10
+    },
+    "firmware/App/seal_loop.c": {
+      "physical_lines": 668,
+      "nonblank_excluding_comments": 621,
+      "branch_tokens": 99
+    },
+    "firmware/App/trial.c": {
+      "physical_lines": 162,
+      "nonblank_excluding_comments": 150,
+      "branch_tokens": 45
+    },
+    "firmware/App/journal.c": {
+      "physical_lines": 167,
+      "nonblank_excluding_comments": 153,
+      "branch_tokens": 35
+    },
+    "firmware/Devices/bmp180.c": {
+      "physical_lines": 111,
+      "nonblank_excluding_comments": 97,
+      "branch_tokens": 23
+    },
+    "firmware/Platform/board_io.c": {
+      "physical_lines": 261,
+      "nonblank_excluding_comments": 231,
+      "branch_tokens": 30
+    },
+    "firmware/Platform/pressure_bus.c": {
+      "physical_lines": 161,
+      "nonblank_excluding_comments": 142,
+      "branch_tokens": 19
+    },
+    "firmware/Platform/journal_flash.c": {
+      "physical_lines": 129,
+      "nonblank_excluding_comments": 116,
+      "branch_tokens": 18
+    },
+    "firmware/RTOS/seal_rtos.c": {
+      "physical_lines": 134,
+      "nonblank_excluding_comments": 118,
+      "branch_tokens": 8
+    },
+    "firmware/QP/seal_actors.c": {
+      "physical_lines": 382,
+      "nonblank_excluding_comments": 336,
+      "branch_tokens": 36
+    },
+    "firmware/QP/seal_qp.c": {
+      "physical_lines": 127,
+      "nonblank_excluding_comments": 113,
+      "branch_tokens": 10
+    }
+  },
+  "total": {
+    "physical_lines": 2403,
+    "nonblank_excluding_comments": 2171,
+    "branch_tokens": 339
+  }
+}

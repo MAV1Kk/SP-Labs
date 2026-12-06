@@ -1,0 +1,3 @@
+BOOT SealSlope QP diagnostic
+BENCH kind=stack-returned i=0 start=0 end=0 us=0
+FATAL stack overflow

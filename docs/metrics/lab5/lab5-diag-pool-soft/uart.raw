@@ -1,0 +1,8 @@
+BOOT SealSlope QP diagnostic
+QP_BURST_READY
+BENCH kind=irq-rx i=0 start=0 end=50 us=50
+BENCH kind=irq-delivered i=0 start=0 end=0 us=0
+BENCH kind=irq-queue-drop i=0 start=0 end=0 us=0
+BENCH kind=irq-pool-drop i=0 start=0 end=50 us=50
+BENCH kind=pool-min i=0 start=0 end=0 us=0
+BENCH_DONE

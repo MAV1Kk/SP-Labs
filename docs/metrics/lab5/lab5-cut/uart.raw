@@ -1,0 +1,85 @@
+BOOT SealSlope Lab05 build=sealslope-lab5-1000 journal=32
+FIRST t=187 p=103999 temp=230 adc=2050
+SENSOR t=378 ready=1 status=0
+LIVE t=1057 p=103999 temp=230 a=20 b=9 e=0 k=0 store=0 se=0 slot=1057
+LOAD busy=70410 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=2057 p=103999 temp=230 a=40 b=19 e=0 k=0 store=0 se=0 slot=2057
+LOAD busy=70114 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=3057 p=103999 temp=230 a=60 b=29 e=0 k=0 store=0 se=0 slot=3057
+LOAD busy=70135 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=4057 p=103999 temp=230 a=80 b=39 e=0 k=0 store=0 se=0 slot=4057
+LOAD busy=70231 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=5057 p=103999 temp=230 a=100 b=49 e=0 k=0 store=0 se=0 slot=5057
+LOAD busy=70250 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=6057 p=103999 temp=230 a=120 b=59 e=0 k=0 store=0 se=0 slot=6057
+LOAD busy=70299 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=7057 p=103999 temp=230 a=140 b=69 e=0 k=0 store=0 se=0 slot=7057
+LOAD busy=70294 mk=0 ma=0 mb=0 ore=0 drop=0
+STAT name=key unit=us n=1412 min=31 avg=38 max=49
+STAT name=adc unit=us n=142 min=39 avg=47 max=48
+STAT name=bmp unit=us n=210 min=1332 avg=1968 max=9945
+STAT name=trial unit=us n=0 min=0 avg=0 max=0
+STAT name=journal unit=us n=0 min=0 avg=0 max=0
+STAT name=uart unit=us n=7 min=3687 avg=3793 max=3862
+STAT name=loop unit=us n=6880 min=26 avg=31 max=3908
+STAT name=key_period unit=ms n=1412 min=5 avg=5 max=5
+STAT name=adc_period unit=ms n=141 min=50 avg=50 max=50
+STAT name=bmp_period unit=ms n=69 min=100 avg=100 max=100
+MEM stack=580 heap=0
+ACK t=7122 cmd=STATUS state=0 ready=1 adc=2050 limit=110 locked=0
+ACK t=7123 cmd=DUMP ok=1 n=32
+TASK name=Seal cpu_us=1745889 window_us=7094058 prio=2
+STACK task=Seal free_min_words=49
+TASK name=IDLE cpu_us=4507246 window_us=7094058 prio=0
+STACK task=IDLE free_min_words=75
+TASK name=Pressure cpu_us=441601 window_us=7094058 prio=3
+STACK task=Pressure free_min_words=89
+TASK name=Input cpu_us=395835 window_us=7094058 prio=4
+STACK task=Input free_min_words=48
+STACK msp_used_bytes=580
+HEAP os_total=0 os_used=0
+TICK n=7103 total_us=845421 max_us=234 hz=1000
+QSTAT key_drop=0 pressure_drop=0 dial_drop=0 tx_drop=0
+QSTAT input_peak=1 pressure_peak=1 seal_peak=3 pool_min=11 pool_total=12
+QSTAT irq_post=2 irq_drop=0
+ENTRY t=7123 trial=39 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7168 trial=40 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7188 trial=41 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7208 trial=42 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7228 trial=43 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7248 trial=44 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7268 trial=45 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7288 trial=46 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7308 trial=47 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7328 trial=48 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7348 trial=49 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7368 trial=50 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7388 trial=51 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7408 trial=52 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7428 trial=53 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7448 trial=54 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7468 trial=55 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7488 trial=56 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7508 trial=57 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7528 trial=58 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7548 trial=59 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7568 trial=60 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7588 trial=61 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7608 trial=62 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7628 trial=63 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7648 trial=64 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7668 trial=65 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7688 trial=66 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7708 trial=67 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7728 trial=68 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7748 trial=69 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+ENTRY t=7768 trial=70 reference=0 slope=0 residual=0 valid=0 limit=100 result=CANCELLED why=operator
+DUMP_END t=7788 n=32
+LIVE t=8057 p=103999 temp=230 a=160 b=79 e=0 k=0 store=0 se=0 slot=8057
+LOAD busy=168275 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=9057 p=103999 temp=230 a=180 b=89 e=0 k=0 store=0 se=0 slot=9057
+LOAD busy=70347 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=10057 p=103999 temp=230 a=200 b=99 e=0 k=0 store=0 se=0 slot=10057
+LOAD busy=70282 mk=0 ma=0 mb=0 ore=0 drop=0
+LIVE t=11057 p=103999 temp=230 a=220 b=109 e=0 k=0 store=0 se=0 slot=11057
+LOAD busy=70299 mk=0 ma=0 mb=0 ore=0 drop=0

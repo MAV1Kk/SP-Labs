@@ -1,0 +1,4 @@
+BOOT SealSlope QP diagnostic
+BENCH kind=starved-releases i=0 start=49 end=49 us=0
+BENCH kind=starve-recovery i=0 start=49 end=248 us=199
+BENCH_DONE

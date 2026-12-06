@@ -1,0 +1,6 @@
+[wokwi]
+version = 1
+firmware = 'firmware/firmware.hex'
+elf = 'firmware/firmware.elf'
+rfc2217ServerPort = 48953
+vcdFile = 'native.vcd'

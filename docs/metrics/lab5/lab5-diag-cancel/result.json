@@ -1,0 +1,12 @@
+{
+  "valid": true,
+  "elf_sha256": "2bd39319949e482f4a21b84a96d730615b9c1df58d8cefd96a38ae6a898297a2",
+  "mode": "bench",
+  "mcu_output": 4322,
+  "completed": true,
+  "fatal": false,
+  "at_utc": "2026-12-04T14:38:56.922305+00:00",
+  "native_vcd_bytes": 389830,
+  "native_vcd_sha256": "1f5231476bd5f7c5bac2f7d7d5508c65e93125a7509efcb4ae9837e38fffd487",
+  "code_status": 0
+}
