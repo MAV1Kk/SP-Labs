@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "language": "stategraph",
+  "code": "{\"version\":1,\"name\":\"input\",\"model\":\"directed\",\"states\":[{\"id\":\"open\",\"label\":\"Відпущено\",\"initial\":true},{\"id\":\"pressed\",\"label\":\"Натиснуто\"}],\"transitions\":[{\"id\":\"t0\",\"source\":\"open\",\"target\":\"pressed\",\"label\":\"Сталий рівень 0\"},{\"id\":\"t1\",\"source\":\"pressed\",\"target\":\"open\",\"label\":\"Сталий рівень 1\"}]}",
+  "derived": {
+    "input": "sha256:a6d5b1df7ae559d9154df6fc8e01e152fb6dd4867014ea4c55c01bd1332c4d03",
+    "engine": "Flow (FlowCraft 1.0.0) in Arkush 1.0.0rc1"
+  }
+}

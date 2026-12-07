@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "language": "architecture",
+  "code": "{\"version\":1,\"name\":\"actors\",\"connectorGap\":38,\"rows\":[\"hardware\",\"upper\",\"controller\",\"storage\"],\"blocks\":[{\"id\":\"hardware\",\"label\":\"STM32C031 · джерела\",\"arrangement\":\"row\",\"children\":[\"gpio\",\"bmp\",\"uart\"]},{\"id\":\"gpio\",\"label\":\"GPIO / ADC\"},{\"id\":\"bmp\",\"label\":\"BMP180 / I²C\"},{\"id\":\"uart\",\"label\":\"USART2 IRQ\"},{\"id\":\"upper\",\"label\":\"Власники входів\",\"arrangement\":\"row\",\"children\":[\"input\",\"pressure\"]},{\"id\":\"input\",\"label\":\"Input · p4\"},{\"id\":\"pressure\",\"label\":\"Pressure · p3\"},{\"id\":\"controller\",\"label\":\"Seal · p2\",\"preferredWidth\":550},{\"id\":\"storage\",\"label\":\"Flash журнал · LD4 · UART TX\",\"preferredWidth\":550}],\"connections\":[{\"id\":\"in\",\"source\":\"gpio\",\"target\":\"input\"},{\"id\":\"press\",\"source\":\"bmp\",\"target\":\"pressure\"},{\"id\":\"serial\",\"source\":\"uart\",\"target\":\"controller\",\"label\":\"UART_READY\"},{\"id\":\"tests\",\"source\":\"input\",\"target\":\"controller\",\"label\":\"KEY / DIAL\"},{\"id\":\"samples\",\"source\":\"pressure\",\"target\":\"controller\",\"label\":\"BMP_READY\"},{\"id\":\"write\",\"source\":\"controller\",\"target\":\"storage\",\"label\":\"Крок журналу\"}]}",
+  "derived": {
+    "input": "sha256:e42b0834579e0f7fbfa8c8c58e429f03b07dc6c113d0c360aaebe144c1806431",
+    "engine": "Flow (FlowCraft 1.0.0) in Arkush 1.0.0rc1"
+  }
+}

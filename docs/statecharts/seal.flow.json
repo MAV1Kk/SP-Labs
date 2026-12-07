@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "language": "stategraph",
+  "code": "{\"version\":1,\"name\":\"seal\",\"model\":\"directed\",\"states\":[{\"id\":\"idle\",\"label\":\"IDLE\",\"initial\":true},{\"id\":\"settle\",\"label\":\"Running / SETTLING\"},{\"id\":\"hold\",\"label\":\"Running / HOLD\"}],\"transitions\":[{\"id\":\"t0\",\"source\":\"idle\",\"target\":\"settle\",\"label\":\"START або TEST\"},{\"id\":\"t1\",\"source\":\"settle\",\"target\":\"hold\",\"label\":\"2 с, достатньо відліків\"},{\"id\":\"t2\",\"source\":\"settle\",\"target\":\"idle\",\"label\":\"CANCEL або INVALID\"},{\"id\":\"t3\",\"source\":\"hold\",\"target\":\"idle\",\"label\":\"Кінець або скасування\"}]}",
+  "derived": {
+    "input": "sha256:09b89bd1437bdd0b4db2faff3695a5835adbc95eca23ef65f984854e19ac859d",
+    "engine": "Flow (FlowCraft 1.0.0) in Arkush 1.0.0rc1"
+  }
+}

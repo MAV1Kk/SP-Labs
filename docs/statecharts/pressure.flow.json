@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "language": "stategraph",
+  "code": "{\"version\":1,\"name\":\"pressure\",\"model\":\"directed\",\"states\":[{\"id\":\"fault\",\"label\":\"Fault\",\"initial\":true},{\"id\":\"wait\",\"label\":\"Online / очікування\"},{\"id\":\"temp\",\"label\":\"Online / температура\"},{\"id\":\"value\",\"label\":\"Online / тиск\"}],\"transitions\":[{\"id\":\"t0\",\"source\":\"fault\",\"target\":\"temp\",\"label\":\"Перевірено ID\"},{\"id\":\"t1\",\"source\":\"wait\",\"target\":\"temp\",\"label\":\"Випуск 100 мс\"},{\"id\":\"t2\",\"source\":\"temp\",\"target\":\"value\",\"label\":\"Компенсація\"},{\"id\":\"t3\",\"source\":\"value\",\"target\":\"wait\",\"label\":\"BMP_READY\"},{\"id\":\"t4\",\"source\":\"temp\",\"target\":\"fault\",\"label\":\"Збій\"},{\"id\":\"t5\",\"source\":\"value\",\"target\":\"fault\",\"label\":\"Збій\"},{\"id\":\"t6\",\"source\":\"wait\",\"target\":\"fault\",\"label\":\"Збій старту\"}]}",
+  "derived": {
+    "input": "sha256:d0fccc1f65ad84260a74b2ba35b8009471411ce1096ccf4cff698a58be46938f",
+    "engine": "Flow (FlowCraft 1.0.0) in Arkush 1.0.0rc1"
+  }
+}
